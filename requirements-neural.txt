@@ -1,0 +1,11 @@
+# Install requirements.txt first.
+# Installation specification; original Colab versions were not archived.
+transformers>=4.45,<5
+torch
+bertopic
+sentence-transformers
+umap-learn
+hdbscan
+python-pptx
+plotly
+

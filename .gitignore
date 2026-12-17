@@ -1,0 +1,30 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.env
+.env.*
+!.env.example
+# Source data and generated model files
+ALFRED_1000_step_instructions.csv
+json_2.1.0/
+*.7z
+*.safetensors
+*.pt
+*.pth
+# New experimental runs
+run/
+paper/
+label_validation/
+alfred_kmeans_final_results/
+alfred_milestone4_results/
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
