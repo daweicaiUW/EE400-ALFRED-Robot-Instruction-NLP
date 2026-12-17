@@ -1,0 +1,6 @@
+﻿Method,Groups,Measure,Value
+k-means,3,Silhouette ↑,0.0657
+LDA,6,Coherence ↑,0.5763
+NMF,7,Coherence ↑,0.7192
+"BERTopic, full",27,Outliers ↓,10.9%
+"BERTopic, filtered",22,Outliers ↓,21.2%

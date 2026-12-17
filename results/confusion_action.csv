@@ -1,0 +1,6 @@
+﻿reference,Navigation,Grasping,Placement,Opening/Closing,Device Control,Cutting/Cleaning,Inspection
+Navigation,426,0,5,39,1,0,12
+Grasping,83,26,32,66,1,7,8
+Placement,27,0,134,29,4,7,6
+Device Control,1,0,1,0,2,0,1
+Cutting/Cleaning,2,1,5,13,0,18,2

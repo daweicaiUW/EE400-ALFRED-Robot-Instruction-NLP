@@ -1,0 +1,1001 @@
+sample_id,bert_original,bert_action,zero_full,score_full,multi_full,zero_action,score_action,multi_action
+1,19,15,moving or navigating to a location,0.9970622062683105,6,moving or navigating to a location,0.993897020816803,7
+2,9,0,opening or closing a container or appliance,0.9992108941078186,7,moving or navigating to a location,0.9986334443092346,7
+3,2,5,moving or navigating to a location,0.9980822801589966,7,opening or closing a container or appliance,0.9982796907424927,7
+4,16,-1,placing or releasing an object,0.991570234298706,6,looking at or inspecting something,0.9856805801391602,7
+5,4,17,looking at or inspecting something,0.9950886368751526,6,looking at or inspecting something,0.9938322901725769,7
+6,-1,2,moving or navigating to a location,0.9971073865890503,5,moving or navigating to a location,0.9984394311904907,6
+7,-1,7,placing or releasing an object,0.9969578385353088,6,placing or releasing an object,0.9821723699569702,5
+8,4,5,placing or releasing an object,0.9876401424407959,5,placing or releasing an object,0.9689233303070068,4
+9,13,-1,moving or navigating to a location,0.9784711003303528,5,moving or navigating to a location,0.9256369471549988,5
+10,4,0,looking at or inspecting something,0.9970884919166565,5,moving or navigating to a location,0.9955167174339294,7
+11,25,2,moving or navigating to a location,0.9962126612663269,7,moving or navigating to a location,0.9978058338165283,7
+12,20,7,placing or releasing an object,0.9920307397842407,6,switching a device on or off,0.9819992184638977,7
+13,0,1,moving or navigating to a location,0.9979613423347473,7,moving or navigating to a location,0.9980359077453613,7
+14,25,-1,moving or navigating to a location,0.9956052899360657,7,moving or navigating to a location,0.9962633848190308,7
+15,15,7,placing or releasing an object,0.9951117038726807,6,placing or releasing an object,0.9729283452033997,7
+16,15,-1,moving or navigating to a location,0.9980069398880005,5,moving or navigating to a location,0.9976795315742493,7
+17,22,16,placing or releasing an object,0.9907079935073853,6,opening or closing a container or appliance,0.9857903718948364,5
+18,5,8,cutting or cleaning an object,0.9936000108718872,7,placing or releasing an object,0.9953562617301941,7
+19,13,-1,moving or navigating to a location,0.9987770915031433,7,moving or navigating to a location,0.9986264109611511,7
+20,19,-1,looking at or inspecting something,0.9958322644233704,7,looking at or inspecting something,0.9799613952636719,6
+21,4,0,moving or navigating to a location,0.9983350038528442,6,looking at or inspecting something,0.9944940209388733,7
+22,14,7,cutting or cleaning an object,0.9958290457725525,6,moving or navigating to a location,0.9599469304084778,6
+23,7,6,moving or navigating to a location,0.9992090463638306,7,moving or navigating to a location,0.9990494847297668,7
+24,5,8,cutting or cleaning an object,0.9977107048034668,6,placing or releasing an object,0.9939000010490417,6
+25,4,5,moving or navigating to a location,0.9869034886360168,6,placing or releasing an object,0.9892611503601074,6
+26,12,10,opening or closing a container or appliance,0.9973455667495728,7,opening or closing a container or appliance,0.9937317371368408,6
+27,-1,12,moving or navigating to a location,0.9991657733917236,6,moving or navigating to a location,0.998283326625824,7
+28,2,5,placing or releasing an object,0.9973845481872559,6,placing or releasing an object,0.9956850409507751,7
+29,6,-1,moving or navigating to a location,0.9991472363471985,5,moving or navigating to a location,0.9984504580497742,7
+30,13,-1,moving or navigating to a location,0.9974396228790283,6,moving or navigating to a location,0.9982222318649292,7
+31,0,1,moving or navigating to a location,0.999116063117981,6,moving or navigating to a location,0.9989650845527649,6
+32,10,3,moving or navigating to a location,0.9980325102806091,6,opening or closing a container or appliance,0.9979374408721924,7
+33,3,-1,moving or navigating to a location,0.9970062971115112,7,moving or navigating to a location,0.9977266788482666,6
+34,18,-1,opening or closing a container or appliance,0.9906120300292969,6,placing or releasing an object,0.995371401309967,6
+35,8,-1,moving or navigating to a location,0.9962403178215027,6,picking up or grasping an object,0.9811543822288513,6
+36,23,19,moving or navigating to a location,0.998485803604126,6,moving or navigating to a location,0.9972974061965942,7
+37,-1,-1,cutting or cleaning an object,0.9969033002853394,6,cutting or cleaning an object,0.9951611757278442,6
+38,19,1,moving or navigating to a location,0.9986801743507385,7,moving or navigating to a location,0.9992157816886902,7
+39,-1,-1,moving or navigating to a location,0.9857391715049744,4,placing or releasing an object,0.959485650062561,3
+40,1,1,moving or navigating to a location,0.996671736240387,7,moving or navigating to a location,0.9960610866546631,6
+41,2,5,opening or closing a container or appliance,0.9970935583114624,7,opening or closing a container or appliance,0.9972221851348877,7
+42,0,-1,moving or navigating to a location,0.9979712963104248,4,moving or navigating to a location,0.9983932971954346,6
+43,-1,1,moving or navigating to a location,0.9963692426681519,6,moving or navigating to a location,0.995115339756012,7
+44,-1,-1,looking at or inspecting something,0.9926117658615112,6,placing or releasing an object,0.9738194346427917,4
+45,22,16,placing or releasing an object,0.9936305284500122,5,placing or releasing an object,0.985366940498352,4
+46,-1,-1,opening or closing a container or appliance,0.995113730430603,7,placing or releasing an object,0.9054208397865295,4
+47,4,0,moving or navigating to a location,0.9980111122131348,6,moving or navigating to a location,0.9949679374694824,7
+48,1,6,moving or navigating to a location,0.9986097812652588,6,opening or closing a container or appliance,0.9989600777626038,7
+49,10,3,opening or closing a container or appliance,0.9927982687950134,6,placing or releasing an object,0.989894688129425,5
+50,16,13,placing or releasing an object,0.9943505525588989,6,cutting or cleaning an object,0.9887027740478516,7
+51,-1,-1,moving or navigating to a location,0.9991294741630554,7,moving or navigating to a location,0.9989641904830933,7
+52,17,11,opening or closing a container or appliance,0.9949970245361328,6,opening or closing a container or appliance,0.9957942366600037,7
+53,23,19,moving or navigating to a location,0.9991266131401062,7,moving or navigating to a location,0.9988526701927185,7
+54,-1,-1,moving or navigating to a location,0.9989302158355713,7,opening or closing a container or appliance,0.998689591884613,7
+55,25,12,moving or navigating to a location,0.9986722469329834,6,moving or navigating to a location,0.9977091550827026,7
+56,-1,-1,looking at or inspecting something,0.9964292645454407,7,placing or releasing an object,0.7548453211784363,5
+57,9,2,moving or navigating to a location,0.9982792735099792,7,moving or navigating to a location,0.9987741708755493,7
+58,14,-1,placing or releasing an object,0.9966189861297607,6,picking up or grasping an object,0.9681498408317566,5
+59,16,18,opening or closing a container or appliance,0.9967476725578308,7,placing or releasing an object,0.9918889999389648,7
+60,5,8,moving or navigating to a location,0.9954330325126648,6,placing or releasing an object,0.9795874357223511,5
+61,8,-1,looking at or inspecting something,0.9963867664337158,6,looking at or inspecting something,0.9846585988998413,5
+62,9,17,moving or navigating to a location,0.9983018636703491,7,moving or navigating to a location,0.9977648854255676,7
+63,0,1,moving or navigating to a location,0.9989311099052429,7,moving or navigating to a location,0.9989049434661865,6
+64,1,1,moving or navigating to a location,0.9968686699867249,6,moving or navigating to a location,0.9980289340019226,5
+65,10,-1,moving or navigating to a location,0.9984695315361023,7,opening or closing a container or appliance,0.9989005327224731,7
+66,7,6,moving or navigating to a location,0.9952428340911865,7,moving or navigating to a location,0.9977623224258423,7
+67,0,15,moving or navigating to a location,0.9977152943611145,7,moving or navigating to a location,0.9927453994750977,7
+68,1,2,moving or navigating to a location,0.998721718788147,7,looking at or inspecting something,0.9982856512069702,7
+69,2,0,opening or closing a container or appliance,0.9991773366928101,6,opening or closing a container or appliance,0.9986441731452942,7
+70,-1,5,moving or navigating to a location,0.9978817701339722,7,opening or closing a container or appliance,0.9989540576934814,7
+71,6,17,moving or navigating to a location,0.9969119429588318,5,moving or navigating to a location,0.9982556104660034,7
+72,22,16,moving or navigating to a location,0.9985579252243042,6,opening or closing a container or appliance,0.9984748363494873,7
+73,1,2,moving or navigating to a location,0.9988011717796326,7,moving or navigating to a location,0.9987491965293884,7
+74,0,1,moving or navigating to a location,0.9981675148010254,4,moving or navigating to a location,0.9989609122276306,7
+75,2,0,moving or navigating to a location,0.9982349872589111,6,opening or closing a container or appliance,0.996372640132904,7
+76,9,2,opening or closing a container or appliance,0.9983821511268616,7,moving or navigating to a location,0.9989292025566101,6
+77,0,1,moving or navigating to a location,0.995841383934021,5,moving or navigating to a location,0.9972439408302307,6
+78,7,6,moving or navigating to a location,0.9984081387519836,7,moving or navigating to a location,0.9987354874610901,7
+79,13,-1,placing or releasing an object,0.9879727959632874,5,placing or releasing an object,0.983765721321106,6
+80,26,3,placing or releasing an object,0.9897719621658325,5,placing or releasing an object,0.9935271143913269,6
+81,26,3,moving or navigating to a location,0.9956205487251282,6,picking up or grasping an object,0.989043116569519,5
+82,1,4,moving or navigating to a location,0.9945642352104187,6,placing or releasing an object,0.9801918268203735,5
+83,13,-1,placing or releasing an object,0.9704723358154297,3,placing or releasing an object,0.9713767766952515,3
+84,13,-1,moving or navigating to a location,0.9972299337387085,7,placing or releasing an object,0.9966035485267639,7
+85,9,-1,opening or closing a container or appliance,0.9972826242446899,7,picking up or grasping an object,0.9733174443244934,5
+86,4,1,moving or navigating to a location,0.9970865249633789,6,moving or navigating to a location,0.9975770711898804,6
+87,26,3,moving or navigating to a location,0.9899781346321106,7,placing or releasing an object,0.935469925403595,4
+88,-1,7,moving or navigating to a location,0.9966859817504883,7,switching a device on or off,0.9818902611732483,7
+89,14,7,cutting or cleaning an object,0.9925897717475891,6,moving or navigating to a location,0.9745966792106628,7
+90,13,-1,looking at or inspecting something,0.9957190155982971,7,moving or navigating to a location,0.9922190308570862,7
+91,3,-1,moving or navigating to a location,0.9976503849029541,6,moving or navigating to a location,0.9975188374519348,5
+92,13,0,moving or navigating to a location,0.9975735545158386,7,looking at or inspecting something,0.9930739402770996,6
+93,10,3,moving or navigating to a location,0.9972503781318665,6,moving or navigating to a location,0.9978671073913574,7
+94,22,16,picking up or grasping an object,0.9951047301292419,6,picking up or grasping an object,0.9929890632629395,6
+95,5,8,moving or navigating to a location,0.9925355911254883,6,placing or releasing an object,0.9769370555877686,6
+96,2,-1,moving or navigating to a location,0.9913949370384216,6,placing or releasing an object,0.9900439977645874,6
+97,3,9,placing or releasing an object,0.9952502846717834,5,placing or releasing an object,0.9886483550071716,6
+98,8,0,opening or closing a container or appliance,0.9983705282211304,6,opening or closing a container or appliance,0.9983795881271362,7
+99,-1,-1,moving or navigating to a location,0.9966705441474915,5,moving or navigating to a location,0.9987496137619019,7
+100,3,-1,moving or navigating to a location,0.9986987709999084,5,moving or navigating to a location,0.995955765247345,7
+101,2,7,opening or closing a container or appliance,0.9944464564323425,6,placing or releasing an object,0.9724822640419006,7
+102,-1,-1,placing or releasing an object,0.9974154829978943,7,placing or releasing an object,0.9828618764877319,6
+103,5,8,placing or releasing an object,0.9983059763908386,7,placing or releasing an object,0.9915871620178223,7
+104,17,11,moving or navigating to a location,0.9991055130958557,6,looking at or inspecting something,0.9975690245628357,7
+105,-1,6,moving or navigating to a location,0.9983688592910767,7,opening or closing a container or appliance,0.9984310865402222,7
+106,4,12,moving or navigating to a location,0.9987720251083374,6,moving or navigating to a location,0.9983908534049988,6
+107,13,0,placing or releasing an object,0.997731626033783,7,moving or navigating to a location,0.9951567053794861,7
+108,0,2,moving or navigating to a location,0.9984402656555176,6,moving or navigating to a location,0.9988707304000854,7
+109,7,6,moving or navigating to a location,0.9982374310493469,7,moving or navigating to a location,0.997764527797699,7
+110,3,0,picking up or grasping an object,0.9958781599998474,5,placing or releasing an object,0.9912127256393433,6
+111,10,3,looking at or inspecting something,0.9959225654602051,6,opening or closing a container or appliance,0.9900617003440857,7
+112,8,12,moving or navigating to a location,0.9988957643508911,7,moving or navigating to a location,0.9988654851913452,7
+113,2,0,opening or closing a container or appliance,0.9977167248725891,7,opening or closing a container or appliance,0.9966530799865723,7
+114,15,0,placing or releasing an object,0.9973329901695251,5,moving or navigating to a location,0.9962145686149597,7
+115,-1,7,moving or navigating to a location,0.996088445186615,7,moving or navigating to a location,0.9969646334648132,7
+116,19,1,moving or navigating to a location,0.9900050759315491,5,moving or navigating to a location,0.9978341460227966,7
+117,-1,-1,opening or closing a container or appliance,0.9987379908561707,7,opening or closing a container or appliance,0.9978638887405396,7
+118,20,16,placing or releasing an object,0.9851987361907959,5,placing or releasing an object,0.9837549328804016,4
+119,21,0,moving or navigating to a location,0.9987075924873352,7,opening or closing a container or appliance,0.9968767166137695,7
+120,24,2,moving or navigating to a location,0.9971420168876648,6,moving or navigating to a location,0.9986205697059631,7
+121,3,0,placing or releasing an object,0.9966846108436584,5,placing or releasing an object,0.9960178136825562,7
+122,9,2,moving or navigating to a location,0.9990931153297424,7,moving or navigating to a location,0.9991679191589355,6
+123,0,17,moving or navigating to a location,0.9986070394515991,7,moving or navigating to a location,0.9972694516181946,7
+124,19,1,moving or navigating to a location,0.9984675049781799,7,moving or navigating to a location,0.998669445514679,7
+125,7,6,moving or navigating to a location,0.998733639717102,7,moving or navigating to a location,0.9986811876296997,7
+126,24,7,placing or releasing an object,0.9970853924751282,6,moving or navigating to a location,0.9881289601325989,5
+127,1,1,moving or navigating to a location,0.9973444938659668,7,moving or navigating to a location,0.9983634948730469,7
+128,3,9,placing or releasing an object,0.991012454032898,6,placing or releasing an object,0.9837306141853333,5
+129,0,2,moving or navigating to a location,0.9972640872001648,5,moving or navigating to a location,0.9981535077095032,7
+130,2,20,opening or closing a container or appliance,0.9986189007759094,6,opening or closing a container or appliance,0.9587273597717285,6
+131,9,20,placing or releasing an object,0.9976126551628113,7,moving or navigating to a location,0.9949545860290527,6
+132,21,0,opening or closing a container or appliance,0.9986985921859741,7,moving or navigating to a location,0.9982333779335022,7
+133,3,1,moving or navigating to a location,0.9961909651756287,6,moving or navigating to a location,0.9974985122680664,6
+134,22,16,opening or closing a container or appliance,0.9986791014671326,6,opening or closing a container or appliance,0.9978969693183899,7
+135,13,-1,placing or releasing an object,0.9864364862442017,7,placing or releasing an object,0.964694082736969,3
+136,12,10,opening or closing a container or appliance,0.9987539649009705,7,opening or closing a container or appliance,0.9907478094100952,7
+137,8,14,moving or navigating to a location,0.9976312518119812,6,looking at or inspecting something,0.9950748085975647,7
+138,5,8,cutting or cleaning an object,0.9977654814720154,6,cutting or cleaning an object,0.9982248544692993,6
+139,4,1,moving or navigating to a location,0.9979350566864014,6,moving or navigating to a location,0.9986425638198853,7
+140,5,8,cutting or cleaning an object,0.9956714510917664,6,cutting or cleaning an object,0.9921066761016846,7
+141,2,0,opening or closing a container or appliance,0.9979208111763,6,moving or navigating to a location,0.9975634217262268,7
+142,4,1,moving or navigating to a location,0.9969849586486816,4,moving or navigating to a location,0.9974177479743958,7
+143,6,1,moving or navigating to a location,0.9987731575965881,6,moving or navigating to a location,0.9992730021476746,7
+144,6,12,moving or navigating to a location,0.9989623427391052,4,moving or navigating to a location,0.9987198710441589,7
+145,4,0,moving or navigating to a location,0.9973389506340027,6,moving or navigating to a location,0.9942301511764526,6
+146,23,19,moving or navigating to a location,0.9984175562858582,7,moving or navigating to a location,0.9981536269187927,7
+147,0,12,moving or navigating to a location,0.9992077946662903,7,moving or navigating to a location,0.9983504414558411,7
+148,25,12,moving or navigating to a location,0.9987055659294128,7,moving or navigating to a location,0.9989825487136841,7
+149,13,-1,moving or navigating to a location,0.9958271980285645,7,moving or navigating to a location,0.9970983862876892,7
+150,20,2,moving or navigating to a location,0.9987127780914307,7,moving or navigating to a location,0.9971569776535034,7
+151,0,2,moving or navigating to a location,0.9958317279815674,5,moving or navigating to a location,0.998163104057312,6
+152,21,21,moving or navigating to a location,0.995520830154419,7,picking up or grasping an object,0.9856181740760803,6
+153,16,-1,moving or navigating to a location,0.998661994934082,6,opening or closing a container or appliance,0.9680754542350769,7
+154,-1,0,moving or navigating to a location,0.9984917640686035,7,opening or closing a container or appliance,0.9976809620857239,7
+155,2,-1,placing or releasing an object,0.9904723763465881,6,looking at or inspecting something,0.9807286262512207,6
+156,0,2,moving or navigating to a location,0.9981834888458252,7,moving or navigating to a location,0.9965643882751465,7
+157,14,-1,placing or releasing an object,0.992455244064331,6,picking up or grasping an object,0.997782289981842,7
+158,5,8,moving or navigating to a location,0.998120903968811,6,opening or closing a container or appliance,0.9975867867469788,6
+159,16,-1,cutting or cleaning an object,0.9985401034355164,7,moving or navigating to a location,0.990656852722168,7
+160,18,-1,looking at or inspecting something,0.9977623224258423,6,looking at or inspecting something,0.9945243000984192,7
+161,-1,0,moving or navigating to a location,0.9979053139686584,6,moving or navigating to a location,0.9966531991958618,7
+162,2,0,opening or closing a container or appliance,0.9969138503074646,7,opening or closing a container or appliance,0.9958580136299133,7
+163,-1,2,moving or navigating to a location,0.9974477887153625,6,moving or navigating to a location,0.9986269474029541,7
+164,23,19,moving or navigating to a location,0.9990495443344116,7,moving or navigating to a location,0.9991032481193542,7
+165,10,3,opening or closing a container or appliance,0.9983639121055603,5,opening or closing a container or appliance,0.9959878325462341,7
+166,14,4,moving or navigating to a location,0.9979108572006226,6,moving or navigating to a location,0.995893657207489,7
+167,-1,-1,moving or navigating to a location,0.9978943467140198,7,moving or navigating to a location,0.9970262050628662,7
+168,16,13,cutting or cleaning an object,0.9938618540763855,6,cutting or cleaning an object,0.9857646822929382,5
+169,8,1,moving or navigating to a location,0.9969885349273682,6,moving or navigating to a location,0.9983634948730469,7
+170,6,5,moving or navigating to a location,0.9971349835395813,7,moving or navigating to a location,0.9982094764709473,7
+171,2,0,placing or releasing an object,0.9911494255065918,6,placing or releasing an object,0.9933852553367615,7
+172,1,20,opening or closing a container or appliance,0.9986826777458191,7,opening or closing a container or appliance,0.9934161305427551,7
+173,14,4,cutting or cleaning an object,0.9959943890571594,6,opening or closing a container or appliance,0.9952527284622192,6
+174,-1,1,moving or navigating to a location,0.9974756240844727,7,moving or navigating to a location,0.9982552528381348,6
+175,-1,21,moving or navigating to a location,0.9990295767784119,6,opening or closing a container or appliance,0.9992156624794006,7
+176,5,13,opening or closing a container or appliance,0.9981082677841187,6,cutting or cleaning an object,0.9978024363517761,6
+177,7,6,moving or navigating to a location,0.9983184337615967,7,moving or navigating to a location,0.9986052513122559,7
+178,5,8,placing or releasing an object,0.9940387010574341,6,placing or releasing an object,0.9859486222267151,6
+179,14,7,placing or releasing an object,0.9953581690788269,6,moving or navigating to a location,0.9915695786476135,7
+180,17,11,moving or navigating to a location,0.9975735545158386,7,moving or navigating to a location,0.998558759689331,7
+181,21,21,opening or closing a container or appliance,0.9971939921379089,6,placing or releasing an object,0.9952928423881531,7
+182,10,3,opening or closing a container or appliance,0.9987163543701172,7,opening or closing a container or appliance,0.9975035786628723,7
+183,16,10,placing or releasing an object,0.9972757697105408,6,placing or releasing an object,0.9953081607818604,6
+184,8,2,moving or navigating to a location,0.9986505508422852,6,looking at or inspecting something,0.9975494742393494,7
+185,23,19,moving or navigating to a location,0.9992978572845459,7,moving or navigating to a location,0.9990354776382446,7
+186,23,19,moving or navigating to a location,0.9982710480690002,7,moving or navigating to a location,0.9982455372810364,7
+187,13,-1,moving or navigating to a location,0.9980381727218628,7,moving or navigating to a location,0.9983983635902405,7
+188,6,-1,moving or navigating to a location,0.998160719871521,5,moving or navigating to a location,0.9916784763336182,4
+189,4,-1,placing or releasing an object,0.9927234053611755,6,placing or releasing an object,0.9726430177688599,6
+190,3,-1,moving or navigating to a location,0.9988104701042175,6,moving or navigating to a location,0.9971330761909485,7
+191,9,18,moving or navigating to a location,0.9989243149757385,7,moving or navigating to a location,0.9988532066345215,7
+192,8,18,moving or navigating to a location,0.9984330534934998,7,moving or navigating to a location,0.9980711936950684,7
+193,1,12,moving or navigating to a location,0.999261736869812,7,moving or navigating to a location,0.9983765482902527,7
+194,-1,21,moving or navigating to a location,0.9988000988960266,6,opening or closing a container or appliance,0.99882572889328,7
+195,17,5,moving or navigating to a location,0.997912585735321,7,opening or closing a container or appliance,0.9987983703613281,7
+196,12,10,moving or navigating to a location,0.9950546622276306,6,looking at or inspecting something,0.961080014705658,7
+197,4,9,moving or navigating to a location,0.9985355734825134,7,moving or navigating to a location,0.9796397089958191,6
+198,17,11,cutting or cleaning an object,0.9964628219604492,6,moving or navigating to a location,0.9943292140960693,6
+199,-1,-1,opening or closing a container or appliance,0.996889054775238,6,moving or navigating to a location,0.9870323538780212,7
+200,24,0,opening or closing a container or appliance,0.9984862208366394,6,moving or navigating to a location,0.9975439310073853,7
+201,9,-1,opening or closing a container or appliance,0.9976953864097595,7,opening or closing a container or appliance,0.999424934387207,7
+202,7,6,moving or navigating to a location,0.9969348311424255,7,moving or navigating to a location,0.9978009462356567,7
+203,0,2,moving or navigating to a location,0.9980005025863647,7,moving or navigating to a location,0.9979101419448853,7
+204,16,13,cutting or cleaning an object,0.997869074344635,6,cutting or cleaning an object,0.9847501516342163,7
+205,0,1,moving or navigating to a location,0.9961611032485962,5,moving or navigating to a location,0.9981732964515686,4
+206,7,6,moving or navigating to a location,0.9968904852867126,7,moving or navigating to a location,0.9963732361793518,7
+207,5,8,opening or closing a container or appliance,0.9940574765205383,7,opening or closing a container or appliance,0.9981478452682495,7
+208,2,7,opening or closing a container or appliance,0.9961056113243103,4,placing or releasing an object,0.9820509552955627,7
+209,2,4,opening or closing a container or appliance,0.9973061084747314,6,opening or closing a container or appliance,0.9937515258789062,7
+210,14,-1,moving or navigating to a location,0.9985925555229187,6,moving or navigating to a location,0.9599034786224365,6
+211,11,14,moving or navigating to a location,0.9984344244003296,7,opening or closing a container or appliance,0.9989368319511414,7
+212,18,-1,moving or navigating to a location,0.9964839816093445,7,moving or navigating to a location,0.9943369626998901,7
+213,1,15,moving or navigating to a location,0.997700572013855,7,moving or navigating to a location,0.9961528778076172,7
+214,12,10,placing or releasing an object,0.9944263100624084,6,placing or releasing an object,0.9964081048965454,7
+215,11,14,moving or navigating to a location,0.99910569190979,6,opening or closing a container or appliance,0.9988033175468445,7
+216,7,-1,moving or navigating to a location,0.9969828724861145,6,opening or closing a container or appliance,0.9983168840408325,7
+217,10,3,placing or releasing an object,0.9938111305236816,6,opening or closing a container or appliance,0.9871296286582947,3
+218,8,2,moving or navigating to a location,0.9986973404884338,7,moving or navigating to a location,0.9988875985145569,7
+219,13,-1,placing or releasing an object,0.9971878528594971,6,placing or releasing an object,0.9927743673324585,7
+220,17,11,moving or navigating to a location,0.9979999661445618,6,moving or navigating to a location,0.9949480295181274,7
+221,10,3,opening or closing a container or appliance,0.9971842765808105,6,opening or closing a container or appliance,0.9979559183120728,7
+222,19,2,moving or navigating to a location,0.9976292252540588,5,moving or navigating to a location,0.9967080354690552,7
+223,0,1,moving or navigating to a location,0.9984160661697388,7,moving or navigating to a location,0.998312771320343,6
+224,-1,7,moving or navigating to a location,0.9947764873504639,7,placing or releasing an object,0.9930616617202759,4
+225,-1,-1,opening or closing a container or appliance,0.9952738285064697,6,opening or closing a container or appliance,0.9957364797592163,6
+226,7,11,opening or closing a container or appliance,0.9974831938743591,7,opening or closing a container or appliance,0.9992308020591736,7
+227,14,0,moving or navigating to a location,0.9978333711624146,6,cutting or cleaning an object,0.9976710081100464,7
+228,-1,-1,placing or releasing an object,0.9958963394165039,6,moving or navigating to a location,0.9926495552062988,7
+229,3,9,looking at or inspecting something,0.9966066479682922,7,moving or navigating to a location,0.996044933795929,7
+230,6,5,moving or navigating to a location,0.998924970626831,7,moving or navigating to a location,0.9987669587135315,7
+231,2,7,opening or closing a container or appliance,0.995935320854187,6,opening or closing a container or appliance,0.9885335564613342,7
+232,14,4,cutting or cleaning an object,0.9960319399833679,6,opening or closing a container or appliance,0.9812118411064148,6
+233,20,14,moving or navigating to a location,0.9982802867889404,7,moving or navigating to a location,0.9989511966705322,7
+234,25,18,moving or navigating to a location,0.998336911201477,7,moving or navigating to a location,0.9962998628616333,7
+235,20,15,moving or navigating to a location,0.9975879788398743,7,moving or navigating to a location,0.9956777691841125,7
+236,3,-1,moving or navigating to a location,0.998950719833374,7,moving or navigating to a location,0.9990878701210022,7
+237,3,-1,moving or navigating to a location,0.9986485838890076,5,moving or navigating to a location,0.9964946508407593,6
+238,20,18,moving or navigating to a location,0.997239351272583,7,moving or navigating to a location,0.9980489015579224,7
+239,12,13,placing or releasing an object,0.9945329427719116,7,placing or releasing an object,0.9980827569961548,7
+240,1,2,moving or navigating to a location,0.9986416697502136,7,moving or navigating to a location,0.9993171691894531,7
+241,2,5,placing or releasing an object,0.9955047369003296,6,placing or releasing an object,0.9870652556419373,7
+242,14,0,opening or closing a container or appliance,0.9985488653182983,6,moving or navigating to a location,0.9975439310073853,7
+243,9,1,moving or navigating to a location,0.9987701177597046,7,moving or navigating to a location,0.9987853765487671,6
+244,9,18,moving or navigating to a location,0.9980309009552002,7,moving or navigating to a location,0.9988242387771606,7
+245,11,4,moving or navigating to a location,0.99812912940979,7,opening or closing a container or appliance,0.9954668879508972,7
+246,16,13,looking at or inspecting something,0.994724452495575,6,placing or releasing an object,0.9756428599357605,6
+247,7,6,moving or navigating to a location,0.9982121586799622,7,moving or navigating to a location,0.9981735348701477,7
+248,3,9,placing or releasing an object,0.9957408905029297,7,placing or releasing an object,0.97315514087677,4
+249,0,2,moving or navigating to a location,0.9974167943000793,7,moving or navigating to a location,0.9980563521385193,7
+250,10,3,opening or closing a container or appliance,0.9920368194580078,6,opening or closing a container or appliance,0.9977726340293884,7
+251,8,14,looking at or inspecting something,0.999235212802887,7,moving or navigating to a location,0.9982519745826721,6
+252,-1,15,moving or navigating to a location,0.9979900121688843,7,moving or navigating to a location,0.994594156742096,7
+253,16,4,placing or releasing an object,0.9936062693595886,6,placing or releasing an object,0.9823570847511292,4
+254,26,3,moving or navigating to a location,0.9938095808029175,6,opening or closing a container or appliance,0.9972712993621826,7
+255,5,8,opening or closing a container or appliance,0.9785413146018982,5,opening or closing a container or appliance,0.9833575487136841,6
+256,-1,5,moving or navigating to a location,0.9992796182632446,7,moving or navigating to a location,0.9984186291694641,7
+257,-1,2,moving or navigating to a location,0.9974149465560913,6,moving or navigating to a location,0.9984344244003296,7
+258,1,15,moving or navigating to a location,0.9985898733139038,7,moving or navigating to a location,0.9898792505264282,7
+259,5,8,placing or releasing an object,0.9958227276802063,7,placing or releasing an object,0.9889276623725891,6
+260,23,19,moving or navigating to a location,0.9971919059753418,6,moving or navigating to a location,0.9971480965614319,7
+261,5,8,moving or navigating to a location,0.9981237649917603,6,moving or navigating to a location,0.9982262253761292,7
+262,12,10,cutting or cleaning an object,0.9959325194358826,6,moving or navigating to a location,0.9797868728637695,6
+263,11,4,opening or closing a container or appliance,0.9960518479347229,6,opening or closing a container or appliance,0.9954414367675781,6
+264,4,-1,moving or navigating to a location,0.9947950839996338,6,placing or releasing an object,0.9761402606964111,7
+265,15,0,placing or releasing an object,0.9983581900596619,7,moving or navigating to a location,0.9949585199356079,7
+266,12,10,cutting or cleaning an object,0.9944406151771545,6,looking at or inspecting something,0.9896209836006165,6
+267,13,-1,placing or releasing an object,0.9951037168502808,6,placing or releasing an object,0.9948037266731262,6
+268,24,0,moving or navigating to a location,0.9981202483177185,6,moving or navigating to a location,0.996631920337677,7
+269,6,-1,moving or navigating to a location,0.9976587295532227,6,moving or navigating to a location,0.9479326009750366,4
+270,11,4,opening or closing a container or appliance,0.9730087518692017,4,placing or releasing an object,0.9867866039276123,6
+271,12,10,cutting or cleaning an object,0.9939848780632019,6,looking at or inspecting something,0.9921940565109253,6
+272,20,1,moving or navigating to a location,0.9979681968688965,6,moving or navigating to a location,0.9976130723953247,6
+273,14,7,placing or releasing an object,0.9968906044960022,6,placing or releasing an object,0.9667500257492065,7
+274,4,17,placing or releasing an object,0.9863754510879517,5,switching a device on or off,0.9929201006889343,6
+275,3,5,placing or releasing an object,0.9967817068099976,7,placing or releasing an object,0.9775646328926086,3
+276,14,4,placing or releasing an object,0.9965488314628601,6,opening or closing a container or appliance,0.9980708956718445,7
+277,0,2,moving or navigating to a location,0.9990912675857544,7,moving or navigating to a location,0.9973548054695129,7
+278,11,4,opening or closing a container or appliance,0.9941064715385437,6,opening or closing a container or appliance,0.9968613982200623,7
+279,14,2,cutting or cleaning an object,0.9961002469062805,6,moving or navigating to a location,0.9747650027275085,7
+280,3,0,moving or navigating to a location,0.9982941150665283,6,placing or releasing an object,0.9963482618331909,7
+281,19,17,moving or navigating to a location,0.9986090064048767,6,moving or navigating to a location,0.9985211491584778,7
+282,4,0,moving or navigating to a location,0.9980571269989014,5,opening or closing a container or appliance,0.9977834224700928,7
+283,3,0,moving or navigating to a location,0.9984485507011414,7,moving or navigating to a location,0.9969786405563354,7
+284,1,1,moving or navigating to a location,0.9983831644058228,6,moving or navigating to a location,0.9986286163330078,6
+285,2,5,moving or navigating to a location,0.9981030821800232,7,opening or closing a container or appliance,0.9978892207145691,6
+286,6,-1,placing or releasing an object,0.996309220790863,6,placing or releasing an object,0.9955933094024658,5
+287,-1,-1,moving or navigating to a location,0.9964937567710876,7,moving or navigating to a location,0.9983118176460266,7
+288,7,-1,looking at or inspecting something,0.9980565905570984,5,moving or navigating to a location,0.9984262585639954,7
+289,7,6,moving or navigating to a location,0.9986537098884583,7,opening or closing a container or appliance,0.9989743828773499,7
+290,11,4,opening or closing a container or appliance,0.9963893890380859,6,opening or closing a container or appliance,0.9494341015815735,5
+291,21,7,opening or closing a container or appliance,0.9902136921882629,6,placing or releasing an object,0.7588303089141846,5
+292,26,3,moving or navigating to a location,0.998051643371582,7,opening or closing a container or appliance,0.9974541664123535,6
+293,11,0,moving or navigating to a location,0.9986876249313354,6,opening or closing a container or appliance,0.9987245202064514,7
+294,1,15,moving or navigating to a location,0.9971292614936829,7,moving or navigating to a location,0.9961528778076172,7
+295,22,16,placing or releasing an object,0.9956395030021667,6,placing or releasing an object,0.987112283706665,5
+296,10,3,placing or releasing an object,0.9930552244186401,6,placing or releasing an object,0.9930930733680725,6
+297,6,18,moving or navigating to a location,0.9963487386703491,5,moving or navigating to a location,0.9967522621154785,7
+298,4,-1,moving or navigating to a location,0.9983609318733215,7,moving or navigating to a location,0.9981398582458496,7
+299,-1,5,moving or navigating to a location,0.9988013505935669,7,moving or navigating to a location,0.9984034895896912,7
+300,12,10,cutting or cleaning an object,0.997830331325531,6,cutting or cleaning an object,0.9925983548164368,7
+301,5,8,cutting or cleaning an object,0.9970870614051819,6,cutting or cleaning an object,0.9933102130889893,7
+302,-1,2,moving or navigating to a location,0.998786449432373,6,moving or navigating to a location,0.9988795518875122,7
+303,8,15,moving or navigating to a location,0.9965279698371887,7,moving or navigating to a location,0.9975361824035645,7
+304,-1,2,moving or navigating to a location,0.9970922470092773,7,moving or navigating to a location,0.998226523399353,7
+305,7,6,moving or navigating to a location,0.9973869323730469,7,moving or navigating to a location,0.9980559945106506,7
+306,4,1,moving or navigating to a location,0.9984201192855835,6,moving or navigating to a location,0.9979302287101746,5
+307,1,18,opening or closing a container or appliance,0.998532772064209,7,moving or navigating to a location,0.9974541664123535,7
+308,1,20,opening or closing a container or appliance,0.9988665580749512,6,opening or closing a container or appliance,0.9923629760742188,7
+309,19,1,moving or navigating to a location,0.9986891150474548,6,moving or navigating to a location,0.9985179305076599,7
+310,1,2,moving or navigating to a location,0.9986076354980469,7,moving or navigating to a location,0.9991441369056702,6
+311,0,17,moving or navigating to a location,0.9984443187713623,5,moving or navigating to a location,0.9979392290115356,7
+312,1,7,opening or closing a container or appliance,0.9898039698600769,6,placing or releasing an object,0.7588303089141846,5
+313,0,14,moving or navigating to a location,0.9964465498924255,6,moving or navigating to a location,0.9945681095123291,7
+314,-1,15,moving or navigating to a location,0.9963005781173706,7,moving or navigating to a location,0.9952849745750427,7
+315,3,-1,moving or navigating to a location,0.9984043836593628,7,moving or navigating to a location,0.9971399903297424,7
+316,4,0,moving or navigating to a location,0.9961017966270447,6,moving or navigating to a location,0.9975439310073853,7
+317,7,6,moving or navigating to a location,0.9967490434646606,7,moving or navigating to a location,0.9967430830001831,6
+318,11,4,opening or closing a container or appliance,0.9985809326171875,6,opening or closing a container or appliance,0.9979745745658875,7
+319,22,16,opening or closing a container or appliance,0.9982753396034241,6,opening or closing a container or appliance,0.99381023645401,6
+320,3,0,moving or navigating to a location,0.9989421367645264,6,placing or releasing an object,0.9958866238594055,7
+321,1,1,moving or navigating to a location,0.9976913332939148,7,moving or navigating to a location,0.9981404542922974,7
+322,3,-1,moving or navigating to a location,0.9990202188491821,7,moving or navigating to a location,0.9981621503829956,7
+323,1,2,moving or navigating to a location,0.9982842206954956,6,moving or navigating to a location,0.997323215007782,7
+324,0,2,moving or navigating to a location,0.998535692691803,5,moving or navigating to a location,0.9988969564437866,7
+325,14,5,placing or releasing an object,0.9980955719947815,6,opening or closing a container or appliance,0.9928753972053528,7
+326,2,5,moving or navigating to a location,0.9951567053794861,6,placing or releasing an object,0.9631393551826477,4
+327,13,-1,placing or releasing an object,0.9933332204818726,4,placing or releasing an object,0.986641526222229,4
+328,5,8,moving or navigating to a location,0.9959794282913208,6,placing or releasing an object,0.9840514063835144,6
+329,8,1,moving or navigating to a location,0.9983496069908142,7,moving or navigating to a location,0.9991515278816223,7
+330,-1,18,moving or navigating to a location,0.9971942901611328,7,moving or navigating to a location,0.9982008934020996,7
+331,4,0,looking at or inspecting something,0.9963020086288452,5,moving or navigating to a location,0.998241662979126,7
+332,17,11,opening or closing a container or appliance,0.9978646636009216,6,opening or closing a container or appliance,0.9960576295852661,6
+333,20,19,moving or navigating to a location,0.9982787370681763,7,opening or closing a container or appliance,0.9986531138420105,7
+334,6,1,moving or navigating to a location,0.9984740018844604,6,moving or navigating to a location,0.9985566139221191,7
+335,16,20,opening or closing a container or appliance,0.9978438019752502,7,opening or closing a container or appliance,0.9963557124137878,7
+336,16,-1,picking up or grasping an object,0.9973360896110535,7,moving or navigating to a location,0.998325765132904,7
+337,16,13,cutting or cleaning an object,0.9982010722160339,6,picking up or grasping an object,0.9907556772232056,7
+338,24,6,moving or navigating to a location,0.9988593459129333,7,moving or navigating to a location,0.9988083243370056,7
+339,12,13,moving or navigating to a location,0.9983322620391846,6,moving or navigating to a location,0.996320366859436,7
+340,18,-1,moving or navigating to a location,0.9985563158988953,6,looking at or inspecting something,0.9971210360527039,7
+341,-1,0,moving or navigating to a location,0.998565137386322,6,moving or navigating to a location,0.9938370585441589,7
+342,18,-1,moving or navigating to a location,0.9984844923019409,7,moving or navigating to a location,0.9981910586357117,7
+343,0,-1,moving or navigating to a location,0.998897135257721,7,moving or navigating to a location,0.9975122213363647,6
+344,13,0,placing or releasing an object,0.9940429925918579,4,moving or navigating to a location,0.9908351898193359,7
+345,8,14,moving or navigating to a location,0.9983893632888794,7,moving or navigating to a location,0.9983492493629456,6
+346,-1,-1,placing or releasing an object,0.9956377744674683,6,placing or releasing an object,0.9932497143745422,5
+347,18,12,moving or navigating to a location,0.9940087199211121,6,moving or navigating to a location,0.9953974485397339,7
+348,5,8,opening or closing a container or appliance,0.9985227584838867,7,placing or releasing an object,0.9965585470199585,6
+349,25,-1,moving or navigating to a location,0.9983041286468506,5,moving or navigating to a location,0.9971895217895508,6
+350,6,1,moving or navigating to a location,0.9988206028938293,5,moving or navigating to a location,0.9984464645385742,7
+351,15,5,moving or navigating to a location,0.9949437975883484,7,placing or releasing an object,0.980167031288147,6
+352,-1,5,moving or navigating to a location,0.9989018440246582,7,opening or closing a container or appliance,0.9978601336479187,7
+353,15,0,picking up or grasping an object,0.9974257349967957,6,placing or releasing an object,0.9936621189117432,5
+354,3,0,moving or navigating to a location,0.998660683631897,7,moving or navigating to a location,0.9979261755943298,7
+355,6,5,moving or navigating to a location,0.9968467354774475,6,moving or navigating to a location,0.9897465705871582,6
+356,2,7,moving or navigating to a location,0.9963875412940979,5,switching a device on or off,0.9818902611732483,7
+357,7,6,moving or navigating to a location,0.9982160925865173,7,moving or navigating to a location,0.9979273080825806,7
+358,3,-1,placing or releasing an object,0.9963864684104919,6,looking at or inspecting something,0.8521746397018433,5
+359,15,-1,moving or navigating to a location,0.998550295829773,7,moving or navigating to a location,0.9991702437400818,7
+360,12,13,opening or closing a container or appliance,0.9987491965293884,6,cutting or cleaning an object,0.9980725646018982,6
+361,23,19,moving or navigating to a location,0.9978317022323608,5,moving or navigating to a location,0.9983003735542297,6
+362,1,2,moving or navigating to a location,0.9972261190414429,7,moving or navigating to a location,0.998974621295929,7
+363,18,-1,looking at or inspecting something,0.9968951344490051,7,looking at or inspecting something,0.9972090125083923,7
+364,10,3,placing or releasing an object,0.993674099445343,6,placing or releasing an object,0.9931361675262451,6
+365,7,6,moving or navigating to a location,0.9984466433525085,7,opening or closing a container or appliance,0.9986448287963867,7
+366,19,2,moving or navigating to a location,0.9986873865127563,6,moving or navigating to a location,0.9993042349815369,7
+367,1,2,moving or navigating to a location,0.998000979423523,7,moving or navigating to a location,0.9981324672698975,6
+368,17,11,opening or closing a container or appliance,0.9944280385971069,6,placing or releasing an object,0.9895467162132263,6
+369,-1,0,opening or closing a container or appliance,0.9963887333869934,7,moving or navigating to a location,0.9954937100410461,7
+370,7,6,moving or navigating to a location,0.9980109930038452,6,moving or navigating to a location,0.9979265332221985,7
+371,-1,-1,moving or navigating to a location,0.9980908036231995,7,moving or navigating to a location,0.9976984858512878,7
+372,12,10,cutting or cleaning an object,0.9969315528869629,6,placing or releasing an object,0.993949830532074,7
+373,26,3,placing or releasing an object,0.9849898815155029,6,placing or releasing an object,0.9640229940414429,3
+374,12,10,cutting or cleaning an object,0.9949082732200623,5,cutting or cleaning an object,0.9836027026176453,6
+375,7,6,moving or navigating to a location,0.9974752068519592,7,moving or navigating to a location,0.9966695308685303,7
+376,17,11,cutting or cleaning an object,0.9968361258506775,6,moving or navigating to a location,0.9947615265846252,7
+377,14,7,placing or releasing an object,0.9967743754386902,7,placing or releasing an object,0.9729283452033997,7
+378,3,9,placing or releasing an object,0.9952863454818726,4,placing or releasing an object,0.9794903993606567,4
+379,9,7,placing or releasing an object,0.9951672554016113,6,moving or navigating to a location,0.9785754084587097,7
+380,0,-1,moving or navigating to a location,0.9981858730316162,7,moving or navigating to a location,0.9986400604248047,6
+381,6,12,moving or navigating to a location,0.9983369708061218,6,moving or navigating to a location,0.997603178024292,7
+382,7,14,moving or navigating to a location,0.9979607462882996,7,moving or navigating to a location,0.9979346990585327,7
+383,17,11,cutting or cleaning an object,0.9915708303451538,6,placing or releasing an object,0.980758011341095,6
+384,22,16,looking at or inspecting something,0.9959333539009094,6,placing or releasing an object,0.9949212074279785,7
+385,1,2,moving or navigating to a location,0.9985182285308838,7,moving or navigating to a location,0.9988607168197632,7
+386,25,15,moving or navigating to a location,0.9967098832130432,7,moving or navigating to a location,0.9929210543632507,7
+387,-1,-1,opening or closing a container or appliance,0.9915420413017273,6,placing or releasing an object,0.9623873233795166,2
+388,6,5,moving or navigating to a location,0.9984952211380005,7,moving or navigating to a location,0.9989097714424133,7
+389,13,-1,picking up or grasping an object,0.9804388284683228,4,picking up or grasping an object,0.8651421666145325,3
+390,24,7,opening or closing a container or appliance,0.9952735900878906,6,placing or releasing an object,0.9650782942771912,7
+391,9,21,moving or navigating to a location,0.99840247631073,7,opening or closing a container or appliance,0.9978809356689453,7
+392,10,3,moving or navigating to a location,0.9954670667648315,6,opening or closing a container or appliance,0.9940190315246582,6
+393,9,20,opening or closing a container or appliance,0.9977496862411499,7,placing or releasing an object,0.9824777841567993,6
+394,16,13,opening or closing a container or appliance,0.9989423751831055,6,cutting or cleaning an object,0.9983506798744202,7
+395,11,4,moving or navigating to a location,0.9977748394012451,7,moving or navigating to a location,0.9984485507011414,7
+396,14,20,opening or closing a container or appliance,0.9843377470970154,6,opening or closing a container or appliance,0.9701915979385376,4
+397,1,-1,moving or navigating to a location,0.9984579682350159,7,moving or navigating to a location,0.9966226816177368,7
+398,19,-1,moving or navigating to a location,0.9968348145484924,7,moving or navigating to a location,0.997242271900177,7
+399,4,12,moving or navigating to a location,0.9986453652381897,7,moving or navigating to a location,0.9989615082740784,7
+400,24,0,opening or closing a container or appliance,0.9982370734214783,6,moving or navigating to a location,0.9975439310073853,7
+401,5,8,moving or navigating to a location,0.9962843656539917,6,placing or releasing an object,0.9830920696258545,6
+402,5,13,opening or closing a container or appliance,0.9973331093788147,6,placing or releasing an object,0.9973083734512329,7
+403,11,4,moving or navigating to a location,0.9980784058570862,7,opening or closing a container or appliance,0.9965574145317078,6
+404,17,11,moving or navigating to a location,0.9987232089042664,6,moving or navigating to a location,0.9984480142593384,7
+405,3,9,placing or releasing an object,0.9936042428016663,5,placing or releasing an object,0.9806332588195801,4
+406,7,6,moving or navigating to a location,0.9981591701507568,7,moving or navigating to a location,0.998754620552063,7
+407,4,1,moving or navigating to a location,0.9990178346633911,7,moving or navigating to a location,0.9991441369056702,7
+408,9,2,moving or navigating to a location,0.99833083152771,7,moving or navigating to a location,0.998294472694397,7
+409,15,-1,moving or navigating to a location,0.9985617399215698,7,moving or navigating to a location,0.9989219307899475,7
+410,3,9,moving or navigating to a location,0.9939447045326233,7,moving or navigating to a location,0.9972660541534424,6
+411,18,-1,opening or closing a container or appliance,0.9960753321647644,6,placing or releasing an object,0.9920513033866882,5
+412,-1,0,opening or closing a container or appliance,0.9975795745849609,7,placing or releasing an object,0.9952555298805237,7
+413,5,8,cutting or cleaning an object,0.9822865128517151,5,cutting or cleaning an object,0.9819473028182983,6
+414,7,6,moving or navigating to a location,0.9961998462677002,7,moving or navigating to a location,0.9913190603256226,7
+415,21,21,opening or closing a container or appliance,0.995569109916687,6,picking up or grasping an object,0.9906461834907532,5
+416,18,-1,moving or navigating to a location,0.998091995716095,6,moving or navigating to a location,0.9979695677757263,7
+417,19,1,moving or navigating to a location,0.9973220229148865,5,moving or navigating to a location,0.9986616373062134,6
+418,-1,9,moving or navigating to a location,0.992862343788147,4,placing or releasing an object,0.9891655445098877,5
+419,18,-1,moving or navigating to a location,0.9865548610687256,6,placing or releasing an object,0.9771611094474792,6
+420,0,14,moving or navigating to a location,0.9987128376960754,7,moving or navigating to a location,0.9988521933555603,7
+421,22,16,opening or closing a container or appliance,0.9957584738731384,6,opening or closing a container or appliance,0.9940117001533508,7
+422,19,2,moving or navigating to a location,0.9974774122238159,6,moving or navigating to a location,0.9985791444778442,7
+423,8,1,moving or navigating to a location,0.9972628951072693,7,moving or navigating to a location,0.9984837770462036,6
+424,1,17,opening or closing a container or appliance,0.999272882938385,7,moving or navigating to a location,0.9984474778175354,7
+425,11,4,moving or navigating to a location,0.9982448220252991,7,opening or closing a container or appliance,0.9981048107147217,7
+426,19,2,moving or navigating to a location,0.9987356066703796,7,moving or navigating to a location,0.9992243647575378,7
+427,6,0,moving or navigating to a location,0.996032178401947,6,moving or navigating to a location,0.9974583387374878,7
+428,-1,-1,moving or navigating to a location,0.99884033203125,7,moving or navigating to a location,0.9985835552215576,7
+429,7,6,opening or closing a container or appliance,0.9984007477760315,7,moving or navigating to a location,0.9983449578285217,7
+430,-1,21,opening or closing a container or appliance,0.9976709485054016,6,picking up or grasping an object,0.992340624332428,6
+431,6,-1,moving or navigating to a location,0.998573362827301,4,moving or navigating to a location,0.9988208413124084,7
+432,0,2,moving or navigating to a location,0.9970436692237854,4,moving or navigating to a location,0.9972375631332397,5
+433,7,6,moving or navigating to a location,0.998494029045105,7,moving or navigating to a location,0.9964559078216553,5
+434,4,9,placing or releasing an object,0.9926066994667053,4,placing or releasing an object,0.9463887810707092,1
+435,9,1,moving or navigating to a location,0.9979685544967651,7,moving or navigating to a location,0.9985722303390503,6
+436,17,11,cutting or cleaning an object,0.993984043598175,4,cutting or cleaning an object,0.9897785186767578,6
+437,23,19,moving or navigating to a location,0.9990230202674866,7,moving or navigating to a location,0.9989294409751892,7
+438,19,14,moving or navigating to a location,0.9983682632446289,7,moving or navigating to a location,0.99577796459198,7
+439,12,10,placing or releasing an object,0.9917747378349304,6,placing or releasing an object,0.9823744297027588,6
+440,20,12,moving or navigating to a location,0.9978966116905212,7,moving or navigating to a location,0.9976483583450317,7
+441,8,1,moving or navigating to a location,0.9990493655204773,6,moving or navigating to a location,0.9985179305076599,7
+442,3,9,moving or navigating to a location,0.9986370801925659,5,moving or navigating to a location,0.9947084188461304,4
+443,7,6,moving or navigating to a location,0.9967299103736877,7,moving or navigating to a location,0.9965307116508484,7
+444,0,1,moving or navigating to a location,0.9983817338943481,7,moving or navigating to a location,0.9988942742347717,6
+445,2,0,opening or closing a container or appliance,0.9984877705574036,6,moving or navigating to a location,0.9939347505569458,7
+446,1,-1,moving or navigating to a location,0.9982044100761414,7,moving or navigating to a location,0.9984111189842224,7
+447,2,5,opening or closing a container or appliance,0.9987094402313232,7,opening or closing a container or appliance,0.9973618388175964,7
+448,12,10,cutting or cleaning an object,0.9955085515975952,6,placing or releasing an object,0.9904033541679382,6
+449,10,3,moving or navigating to a location,0.9978323578834534,6,moving or navigating to a location,0.9958276748657227,7
+450,1,12,moving or navigating to a location,0.9985501766204834,7,moving or navigating to a location,0.9985191226005554,7
+451,-1,-1,moving or navigating to a location,0.9982437491416931,6,moving or navigating to a location,0.9986299276351929,7
+452,0,15,moving or navigating to a location,0.9971395134925842,4,moving or navigating to a location,0.9931948781013489,7
+453,17,11,moving or navigating to a location,0.9986569285392761,6,moving or navigating to a location,0.9980630278587341,7
+454,24,7,placing or releasing an object,0.9969316720962524,6,placing or releasing an object,0.9686959981918335,7
+455,-1,3,opening or closing a container or appliance,0.9953603148460388,7,placing or releasing an object,0.980365514755249,5
+456,-1,-1,moving or navigating to a location,0.9981585741043091,6,moving or navigating to a location,0.9980117082595825,7
+457,7,0,opening or closing a container or appliance,0.9981884360313416,7,opening or closing a container or appliance,0.9982603788375854,7
+458,0,1,moving or navigating to a location,0.9986720085144043,7,moving or navigating to a location,0.9989990592002869,6
+459,0,2,moving or navigating to a location,0.9976389408111572,5,moving or navigating to a location,0.9988365769386292,7
+460,6,-1,placing or releasing an object,0.9860689043998718,4,placing or releasing an object,0.9826926589012146,4
+461,26,3,placing or releasing an object,0.992725133895874,6,opening or closing a container or appliance,0.9871332049369812,6
+462,8,19,moving or navigating to a location,0.9988191723823547,7,moving or navigating to a location,0.9985635876655579,7
+463,2,-1,placing or releasing an object,0.9947506785392761,6,placing or releasing an object,0.9785038232803345,7
+464,16,-1,placing or releasing an object,0.9970724582672119,6,picking up or grasping an object,0.9897633790969849,7
+465,11,4,opening or closing a container or appliance,0.9909427762031555,6,opening or closing a container or appliance,0.9938311576843262,7
+466,18,-1,moving or navigating to a location,0.9982492327690125,6,moving or navigating to a location,0.970791757106781,7
+467,21,0,opening or closing a container or appliance,0.9985932111740112,6,moving or navigating to a location,0.9968772530555725,7
+468,15,5,moving or navigating to a location,0.9847809076309204,5,moving or navigating to a location,0.9934507012367249,6
+469,15,20,placing or releasing an object,0.9977619051933289,7,placing or releasing an object,0.9959889650344849,7
+470,22,0,looking at or inspecting something,0.9983258843421936,6,moving or navigating to a location,0.9964538216590881,6
+471,17,11,placing or releasing an object,0.9978004097938538,6,cutting or cleaning an object,0.9954351186752319,6
+472,6,-1,moving or navigating to a location,0.9987916350364685,6,moving or navigating to a location,0.9984076619148254,7
+473,3,9,placing or releasing an object,0.992391049861908,7,placing or releasing an object,0.9865630269050598,3
+474,1,-1,moving or navigating to a location,0.9974222779273987,6,moving or navigating to a location,0.9984737038612366,7
+475,13,-1,placing or releasing an object,0.9970624446868896,6,placing or releasing an object,0.9967219233512878,7
+476,17,11,moving or navigating to a location,0.9986042976379395,6,looking at or inspecting something,0.9973570704460144,7
+477,4,15,moving or navigating to a location,0.9977427124977112,6,moving or navigating to a location,0.99699866771698,6
+478,6,5,moving or navigating to a location,0.998472273349762,5,moving or navigating to a location,0.9976650476455688,7
+479,-1,-1,moving or navigating to a location,0.9978837370872498,5,moving or navigating to a location,0.9975518584251404,6
+480,0,1,moving or navigating to a location,0.9955947399139404,6,moving or navigating to a location,0.996376633644104,6
+481,4,-1,moving or navigating to a location,0.9976439476013184,6,moving or navigating to a location,0.9986925721168518,7
+482,20,-1,moving or navigating to a location,0.9983732104301453,7,moving or navigating to a location,0.9977644681930542,7
+483,7,-1,moving or navigating to a location,0.9987878799438477,7,opening or closing a container or appliance,0.9990887641906738,7
+484,0,2,moving or navigating to a location,0.9986323714256287,7,moving or navigating to a location,0.9987043142318726,7
+485,3,-1,moving or navigating to a location,0.9982625842094421,6,moving or navigating to a location,0.9987062215805054,7
+486,0,-1,moving or navigating to a location,0.9988309741020203,7,moving or navigating to a location,0.9984901547431946,7
+487,2,0,moving or navigating to a location,0.9975841641426086,6,moving or navigating to a location,0.9973453879356384,7
+488,15,7,placing or releasing an object,0.9963209629058838,6,placing or releasing an object,0.9878466725349426,6
+489,2,0,moving or navigating to a location,0.9978098273277283,6,moving or navigating to a location,0.9975439310073853,7
+490,-1,-1,moving or navigating to a location,0.99658203125,7,placing or releasing an object,0.9689966440200806,6
+491,-1,-1,placing or releasing an object,0.9920876622200012,4,placing or releasing an object,0.9525085091590881,4
+492,20,18,moving or navigating to a location,0.9985655546188354,7,moving or navigating to a location,0.9990816712379456,7
+493,0,15,moving or navigating to a location,0.9980831742286682,7,moving or navigating to a location,0.9946770668029785,7
+494,13,-1,opening or closing a container or appliance,0.9973613023757935,7,moving or navigating to a location,0.9778492450714111,7
+495,26,3,placing or releasing an object,0.992759108543396,5,placing or releasing an object,0.9737675189971924,3
+496,15,7,moving or navigating to a location,0.9508939981460571,6,moving or navigating to a location,0.9721989035606384,5
+497,10,-1,moving or navigating to a location,0.997717559337616,6,moving or navigating to a location,0.998603343963623,7
+498,17,11,opening or closing a container or appliance,0.9976277947425842,7,opening or closing a container or appliance,0.9962910413742065,7
+499,10,-1,moving or navigating to a location,0.9975188374519348,6,moving or navigating to a location,0.9985857009887695,7
+500,23,19,moving or navigating to a location,0.9984618425369263,7,moving or navigating to a location,0.9980071783065796,7
+501,0,18,moving or navigating to a location,0.9982771873474121,7,moving or navigating to a location,0.999133825302124,7
+502,16,0,moving or navigating to a location,0.9974029660224915,6,moving or navigating to a location,0.9957503080368042,7
+503,21,4,moving or navigating to a location,0.9977294206619263,7,opening or closing a container or appliance,0.9966363906860352,7
+504,12,10,cutting or cleaning an object,0.9879165887832642,5,cutting or cleaning an object,0.9853415489196777,7
+505,11,4,placing or releasing an object,0.9942384958267212,6,opening or closing a container or appliance,0.9929372668266296,7
+506,19,2,moving or navigating to a location,0.9959115982055664,6,moving or navigating to a location,0.998435914516449,6
+507,6,2,moving or navigating to a location,0.998227059841156,7,moving or navigating to a location,0.9991657733917236,7
+508,2,7,placing or releasing an object,0.9947722554206848,6,moving or navigating to a location,0.9734967350959778,6
+509,4,0,moving or navigating to a location,0.9971427321434021,6,moving or navigating to a location,0.9951360821723938,7
+510,17,11,placing or releasing an object,0.9950444102287292,6,placing or releasing an object,0.9855392575263977,5
+511,11,4,moving or navigating to a location,0.9959943294525146,6,opening or closing a container or appliance,0.9978604316711426,7
+512,5,10,opening or closing a container or appliance,0.9983094334602356,6,placing or releasing an object,0.995159387588501,7
+513,13,-1,opening or closing a container or appliance,0.9989495277404785,6,moving or navigating to a location,0.9947381615638733,7
+514,-1,5,moving or navigating to a location,0.9989622235298157,7,moving or navigating to a location,0.998317301273346,7
+515,12,10,moving or navigating to a location,0.9977375268936157,6,moving or navigating to a location,0.9745535254478455,7
+516,9,-1,cutting or cleaning an object,0.9975458979606628,5,moving or navigating to a location,0.9971895217895508,6
+517,15,0,placing or releasing an object,0.9969100952148438,7,placing or releasing an object,0.9959712624549866,6
+518,1,-1,moving or navigating to a location,0.9977642297744751,6,moving or navigating to a location,0.9976915717124939,7
+519,21,4,moving or navigating to a location,0.9978545308113098,6,opening or closing a container or appliance,0.9965081214904785,7
+520,-1,0,looking at or inspecting something,0.9869173169136047,6,opening or closing a container or appliance,0.9946484565734863,7
+521,5,8,opening or closing a container or appliance,0.9989853501319885,7,opening or closing a container or appliance,0.9976463317871094,7
+522,3,9,placing or releasing an object,0.9940444827079773,5,placing or releasing an object,0.9845085144042969,2
+523,10,-1,moving or navigating to a location,0.9945811033248901,7,opening or closing a container or appliance,0.998749852180481,7
+524,14,7,cutting or cleaning an object,0.9979147911071777,6,moving or navigating to a location,0.9978129863739014,7
+525,17,11,cutting or cleaning an object,0.9758006930351257,4,cutting or cleaning an object,0.9890395998954773,7
+526,-1,2,moving or navigating to a location,0.9980178475379944,7,moving or navigating to a location,0.9987168908119202,7
+527,16,13,cutting or cleaning an object,0.9930688142776489,6,cutting or cleaning an object,0.9355056285858154,6
+528,6,-1,looking at or inspecting something,0.9976950287818909,4,moving or navigating to a location,0.9949202537536621,6
+529,-1,9,placing or releasing an object,0.9947201013565063,7,placing or releasing an object,0.8832656145095825,2
+530,16,0,placing or releasing an object,0.9968153834342957,6,moving or navigating to a location,0.996992290019989,7
+531,8,14,moving or navigating to a location,0.9991471171379089,7,moving or navigating to a location,0.999091386795044,7
+532,14,20,opening or closing a container or appliance,0.9981826543807983,6,placing or releasing an object,0.9930834174156189,7
+533,4,1,moving or navigating to a location,0.9946920275688171,6,moving or navigating to a location,0.9975124597549438,6
+534,-1,21,moving or navigating to a location,0.996898353099823,6,picking up or grasping an object,0.9974743127822876,7
+535,1,-1,moving or navigating to a location,0.9953578114509583,7,moving or navigating to a location,0.9947022199630737,6
+536,11,4,placing or releasing an object,0.995452880859375,6,opening or closing a container or appliance,0.9942941665649414,6
+537,8,12,moving or navigating to a location,0.9991078972816467,7,moving or navigating to a location,0.9988380670547485,7
+538,11,4,opening or closing a container or appliance,0.9983160495758057,7,opening or closing a container or appliance,0.9993007779121399,7
+539,24,-1,opening or closing a container or appliance,0.9984451532363892,6,placing or releasing an object,0.9957401752471924,6
+540,0,-1,moving or navigating to a location,0.9984423518180847,7,moving or navigating to a location,0.9972848296165466,7
+541,-1,-1,moving or navigating to a location,0.9984188079833984,6,moving or navigating to a location,0.9986400604248047,6
+542,10,3,placing or releasing an object,0.9976324439048767,6,picking up or grasping an object,0.9909986853599548,6
+543,15,-1,moving or navigating to a location,0.9977707266807556,7,moving or navigating to a location,0.9974918365478516,7
+544,19,2,moving or navigating to a location,0.9983886480331421,6,moving or navigating to a location,0.9979365468025208,7
+545,18,-1,opening or closing a container or appliance,0.9978148341178894,7,opening or closing a container or appliance,0.9988703727722168,7
+546,22,16,placing or releasing an object,0.998383641242981,6,opening or closing a container or appliance,0.9976879358291626,7
+547,3,-1,moving or navigating to a location,0.99918133020401,7,moving or navigating to a location,0.9987334609031677,7
+548,25,-1,moving or navigating to a location,0.9984775185585022,5,moving or navigating to a location,0.9977356195449829,7
+549,-1,18,moving or navigating to a location,0.9985973238945007,7,moving or navigating to a location,0.998967707157135,7
+550,17,11,moving or navigating to a location,0.9978852868080139,6,moving or navigating to a location,0.9977618455886841,7
+551,6,2,moving or navigating to a location,0.9975221753120422,6,moving or navigating to a location,0.998807430267334,7
+552,25,12,moving or navigating to a location,0.9976231455802917,7,moving or navigating to a location,0.9981873631477356,7
+553,8,17,moving or navigating to a location,0.9982202053070068,7,moving or navigating to a location,0.9988555312156677,7
+554,12,10,cutting or cleaning an object,0.9920949935913086,3,cutting or cleaning an object,0.9321825504302979,7
+555,11,4,placing or releasing an object,0.9778053760528564,4,opening or closing a container or appliance,0.9902740120887756,5
+556,0,18,moving or navigating to a location,0.9987246990203857,7,moving or navigating to a location,0.9990972280502319,7
+557,16,13,cutting or cleaning an object,0.9973177313804626,6,cutting or cleaning an object,0.9897493124008179,6
+558,12,10,placing or releasing an object,0.9875711798667908,6,placing or releasing an object,0.9890298843383789,6
+559,25,-1,moving or navigating to a location,0.9967844486236572,5,moving or navigating to a location,0.9968651533126831,7
+560,13,-1,moving or navigating to a location,0.9964595437049866,5,moving or navigating to a location,0.9963250160217285,6
+561,14,20,opening or closing a container or appliance,0.9980676174163818,6,placing or releasing an object,0.9913073778152466,7
+562,6,5,moving or navigating to a location,0.9971416592597961,6,moving or navigating to a location,0.9978976845741272,6
+563,15,-1,placing or releasing an object,0.9938336610794067,5,moving or navigating to a location,0.9935916066169739,7
+564,4,-1,moving or navigating to a location,0.9988648295402527,7,moving or navigating to a location,0.9980951547622681,7
+565,8,18,moving or navigating to a location,0.99622642993927,7,moving or navigating to a location,0.9985098838806152,7
+566,4,-1,looking at or inspecting something,0.9977062940597534,6,picking up or grasping an object,0.9767144918441772,6
+567,14,18,moving or navigating to a location,0.9984827637672424,6,moving or navigating to a location,0.9951454401016235,6
+568,22,16,placing or releasing an object,0.9901243448257446,6,placing or releasing an object,0.9883153438568115,4
+569,1,20,opening or closing a container or appliance,0.9980747103691101,6,picking up or grasping an object,0.995066225528717,5
+570,11,4,opening or closing a container or appliance,0.9980783462524414,6,opening or closing a container or appliance,0.9962499737739563,7
+571,23,19,moving or navigating to a location,0.9981574416160583,7,moving or navigating to a location,0.9989256858825684,7
+572,22,16,placing or releasing an object,0.9932997226715088,6,placing or releasing an object,0.9778964519500732,6
+573,10,3,placing or releasing an object,0.9888388514518738,5,placing or releasing an object,0.9832911491394043,5
+574,4,7,placing or releasing an object,0.9918185472488403,4,placing or releasing an object,0.962806761264801,6
+575,10,-1,moving or navigating to a location,0.9924980401992798,7,moving or navigating to a location,0.9633727669715881,6
+576,-1,16,moving or navigating to a location,0.9982863664627075,7,opening or closing a container or appliance,0.9979597926139832,7
+577,23,19,moving or navigating to a location,0.9967707395553589,7,opening or closing a container or appliance,0.9978236556053162,7
+578,1,2,moving or navigating to a location,0.9992620348930359,7,moving or navigating to a location,0.9985804557800293,7
+579,15,0,picking up or grasping an object,0.9936276078224182,6,moving or navigating to a location,0.9968727231025696,6
+580,1,20,opening or closing a container or appliance,0.9986123442649841,7,opening or closing a container or appliance,0.9945363998413086,5
+581,-1,1,moving or navigating to a location,0.9985836744308472,7,moving or navigating to a location,0.997907817363739,7
+582,16,0,opening or closing a container or appliance,0.9983612298965454,6,moving or navigating to a location,0.9940164089202881,7
+583,1,12,moving or navigating to a location,0.9984847903251648,7,moving or navigating to a location,0.9982732534408569,7
+584,-1,-1,moving or navigating to a location,0.9976071715354919,7,moving or navigating to a location,0.9982131719589233,7
+585,8,19,moving or navigating to a location,0.9980174899101257,6,moving or navigating to a location,0.995430588722229,7
+586,0,12,moving or navigating to a location,0.9988320469856262,7,moving or navigating to a location,0.9990198612213135,7
+587,3,9,moving or navigating to a location,0.997787356376648,7,moving or navigating to a location,0.9985724091529846,7
+588,10,3,moving or navigating to a location,0.9969297647476196,6,opening or closing a container or appliance,0.9914313554763794,5
+589,3,9,moving or navigating to a location,0.995485246181488,7,opening or closing a container or appliance,0.9978228211402893,7
+590,-1,12,moving or navigating to a location,0.9989700317382812,7,opening or closing a container or appliance,0.9986246824264526,7
+591,26,3,placing or releasing an object,0.9879152178764343,5,placing or releasing an object,0.9860981702804565,4
+592,3,1,placing or releasing an object,0.9973214268684387,6,placing or releasing an object,0.9974263906478882,6
+593,14,7,cutting or cleaning an object,0.9977788925170898,6,moving or navigating to a location,0.9786993265151978,7
+594,11,4,moving or navigating to a location,0.9991989731788635,7,moving or navigating to a location,0.9990600943565369,7
+595,0,2,moving or navigating to a location,0.997551441192627,6,opening or closing a container or appliance,0.9986076354980469,7
+596,13,0,moving or navigating to a location,0.9980207681655884,7,moving or navigating to a location,0.9970195889472961,7
+597,14,0,cutting or cleaning an object,0.997438907623291,6,moving or navigating to a location,0.99742192029953,7
+598,1,1,moving or navigating to a location,0.9989644289016724,7,moving or navigating to a location,0.9985179305076599,7
+599,20,17,moving or navigating to a location,0.9974812269210815,7,moving or navigating to a location,0.9983064532279968,7
+600,13,-1,moving or navigating to a location,0.9841638207435608,3,placing or releasing an object,0.9697254300117493,3
+601,14,-1,cutting or cleaning an object,0.997308075428009,6,placing or releasing an object,0.9835256934165955,7
+602,10,-1,moving or navigating to a location,0.9980022311210632,7,moving or navigating to a location,0.9986221194267273,6
+603,3,9,placing or releasing an object,0.9946736097335815,5,placing or releasing an object,0.9939711093902588,6
+604,-1,1,moving or navigating to a location,0.9957661032676697,5,moving or navigating to a location,0.9979614615440369,6
+605,7,6,moving or navigating to a location,0.9982794523239136,7,opening or closing a container or appliance,0.9972296357154846,7
+606,1,-1,opening or closing a container or appliance,0.9984962940216064,7,moving or navigating to a location,0.9940176010131836,7
+607,-1,12,moving or navigating to a location,0.9950659275054932,6,moving or navigating to a location,0.9977054595947266,7
+608,11,5,moving or navigating to a location,0.9968907237052917,5,moving or navigating to a location,0.9991479516029358,7
+609,4,12,moving or navigating to a location,0.998479962348938,7,moving or navigating to a location,0.9977617263793945,7
+610,3,1,placing or releasing an object,0.9979877471923828,7,opening or closing a container or appliance,0.9976091384887695,7
+611,15,5,placing or releasing an object,0.9980466365814209,7,placing or releasing an object,0.9942966103553772,7
+612,2,-1,opening or closing a container or appliance,0.9950103163719177,6,opening or closing a container or appliance,0.9878225326538086,6
+613,5,8,opening or closing a container or appliance,0.9986136555671692,6,picking up or grasping an object,0.9955542087554932,7
+614,21,-1,opening or closing a container or appliance,0.9988394379615784,6,placing or releasing an object,0.99356609582901,7
+615,5,8,opening or closing a container or appliance,0.99793541431427,6,placing or releasing an object,0.9958701133728027,7
+616,-1,1,moving or navigating to a location,0.9976316094398499,6,moving or navigating to a location,0.9980831742286682,6
+617,8,17,moving or navigating to a location,0.9979753494262695,6,moving or navigating to a location,0.9980587363243103,7
+618,9,15,moving or navigating to a location,0.9981043338775635,7,moving or navigating to a location,0.9975007772445679,7
+619,-1,-1,moving or navigating to a location,0.997394859790802,7,moving or navigating to a location,0.9986998438835144,6
+620,1,14,opening or closing a container or appliance,0.997776210308075,7,moving or navigating to a location,0.9965858459472656,6
+621,20,2,moving or navigating to a location,0.9987385869026184,7,moving or navigating to a location,0.9979667067527771,7
+622,-1,-1,moving or navigating to a location,0.9980740547180176,6,moving or navigating to a location,0.9987471103668213,6
+623,14,4,cutting or cleaning an object,0.9962224960327148,6,placing or releasing an object,0.9655619859695435,4
+624,-1,-1,moving or navigating to a location,0.9985374808311462,6,looking at or inspecting something,0.9989961385726929,7
+625,1,12,moving or navigating to a location,0.9979566335678101,7,moving or navigating to a location,0.9976481199264526,7
+626,4,0,moving or navigating to a location,0.9979657530784607,6,moving or navigating to a location,0.9958529472351074,7
+627,-1,-1,moving or navigating to a location,0.9980291724205017,7,moving or navigating to a location,0.9976075291633606,7
+628,4,0,looking at or inspecting something,0.9971120357513428,6,moving or navigating to a location,0.9920608997344971,7
+629,1,-1,moving or navigating to a location,0.9986515045166016,7,moving or navigating to a location,0.9982960224151611,7
+630,3,9,placing or releasing an object,0.9945283532142639,7,placing or releasing an object,0.9924718141555786,5
+631,10,3,placing or releasing an object,0.9962358474731445,6,placing or releasing an object,0.9946640133857727,7
+632,9,4,moving or navigating to a location,0.9988799691200256,6,opening or closing a container or appliance,0.9985173344612122,7
+633,26,3,moving or navigating to a location,0.9979974031448364,6,opening or closing a container or appliance,0.99852454662323,7
+634,19,1,moving or navigating to a location,0.9981368184089661,6,moving or navigating to a location,0.9989871382713318,7
+635,20,-1,moving or navigating to a location,0.9955109357833862,6,placing or releasing an object,0.9669055938720703,5
+636,18,-1,opening or closing a container or appliance,0.9974616169929504,6,moving or navigating to a location,0.9966928958892822,7
+637,20,18,moving or navigating to a location,0.9967412948608398,7,moving or navigating to a location,0.9951143264770508,7
+638,12,10,looking at or inspecting something,0.9928544759750366,6,placing or releasing an object,0.9955946803092957,6
+639,3,9,placing or releasing an object,0.997540295124054,6,placing or releasing an object,0.9947076439857483,7
+640,15,5,moving or navigating to a location,0.99150151014328,6,opening or closing a container or appliance,0.9676925539970398,6
+641,7,6,moving or navigating to a location,0.9982207417488098,6,moving or navigating to a location,0.9988352060317993,7
+642,18,-1,placing or releasing an object,0.9948713779449463,6,placing or releasing an object,0.967218816280365,7
+643,24,0,moving or navigating to a location,0.9982299208641052,6,moving or navigating to a location,0.996992290019989,7
+644,5,8,moving or navigating to a location,0.9959962964057922,6,looking at or inspecting something,0.9949518442153931,7
+645,-1,7,opening or closing a container or appliance,0.995660126209259,7,moving or navigating to a location,0.9868537783622742,7
+646,8,19,moving or navigating to a location,0.9994523525238037,7,moving or navigating to a location,0.9979903101921082,7
+647,0,1,moving or navigating to a location,0.9972405433654785,7,moving or navigating to a location,0.9981892108917236,6
+648,10,-1,moving or navigating to a location,0.9989392161369324,6,moving or navigating to a location,0.9976974725723267,7
+649,13,-1,moving or navigating to a location,0.9981158375740051,6,moving or navigating to a location,0.9991239309310913,7
+650,8,2,placing or releasing an object,0.9929221272468567,6,moving or navigating to a location,0.9729124903678894,7
+651,14,-1,placing or releasing an object,0.9960999488830566,6,placing or releasing an object,0.9934747815132141,7
+652,5,8,cutting or cleaning an object,0.9932516813278198,5,cutting or cleaning an object,0.9884191155433655,6
+653,13,-1,placing or releasing an object,0.9828739166259766,4,placing or releasing an object,0.8469499349594116,2
+654,20,18,moving or navigating to a location,0.9971809387207031,7,moving or navigating to a location,0.9980500340461731,7
+655,20,-1,moving or navigating to a location,0.9978898167610168,6,moving or navigating to a location,0.9982580542564392,6
+656,21,7,opening or closing a container or appliance,0.99387127161026,6,opening or closing a container or appliance,0.9619625210762024,7
+657,1,1,moving or navigating to a location,0.998427152633667,7,moving or navigating to a location,0.9983379244804382,7
+658,25,1,moving or navigating to a location,0.9981368780136108,7,moving or navigating to a location,0.9989683032035828,7
+659,1,-1,moving or navigating to a location,0.9988757371902466,7,moving or navigating to a location,0.9982154369354248,7
+660,4,17,placing or releasing an object,0.9974994659423828,6,placing or releasing an object,0.9946916103363037,7
+661,15,-1,moving or navigating to a location,0.9978060126304626,7,opening or closing a container or appliance,0.9994617700576782,7
+662,23,19,moving or navigating to a location,0.9985641241073608,6,moving or navigating to a location,0.997870683670044,7
+663,26,3,placing or releasing an object,0.9957900047302246,6,opening or closing a container or appliance,0.998258113861084,6
+664,12,13,moving or navigating to a location,0.9983879327774048,7,placing or releasing an object,0.9970616102218628,7
+665,15,-1,moving or navigating to a location,0.996828019618988,6,moving or navigating to a location,0.994455099105835,7
+666,19,2,moving or navigating to a location,0.9977754354476929,5,moving or navigating to a location,0.9987873435020447,6
+667,2,-1,opening or closing a container or appliance,0.9916127920150757,6,placing or releasing an object,0.9727583527565002,6
+668,11,4,placing or releasing an object,0.9920219779014587,6,opening or closing a container or appliance,0.9849905967712402,5
+669,2,14,opening or closing a container or appliance,0.9980418086051941,6,opening or closing a container or appliance,0.991277813911438,7
+670,1,2,moving or navigating to a location,0.9985313415527344,7,moving or navigating to a location,0.9989370703697205,7
+671,1,-1,moving or navigating to a location,0.9982268810272217,6,moving or navigating to a location,0.9986400604248047,6
+672,1,17,moving or navigating to a location,0.9986250996589661,6,moving or navigating to a location,0.9980617761611938,7
+673,26,3,placing or releasing an object,0.9948277473449707,7,placing or releasing an object,0.9734811782836914,6
+674,21,21,moving or navigating to a location,0.9963798522949219,6,moving or navigating to a location,0.9966451525688171,7
+675,10,-1,moving or navigating to a location,0.9968776702880859,6,moving or navigating to a location,0.9977447390556335,7
+676,6,5,moving or navigating to a location,0.9965047836303711,7,opening or closing a container or appliance,0.9882510900497437,6
+677,8,1,moving or navigating to a location,0.9966168403625488,6,moving or navigating to a location,0.9987558722496033,5
+678,17,11,opening or closing a container or appliance,0.9983606338500977,7,opening or closing a container or appliance,0.9963434934616089,7
+679,10,3,moving or navigating to a location,0.9988071322441101,7,opening or closing a container or appliance,0.9975160360336304,7
+680,0,1,moving or navigating to a location,0.9984833002090454,7,moving or navigating to a location,0.9990490674972534,7
+681,-1,3,placing or releasing an object,0.9943013191223145,6,moving or navigating to a location,0.9947110414505005,7
+682,0,1,moving or navigating to a location,0.9972620606422424,6,moving or navigating to a location,0.9988181591033936,7
+683,3,9,placing or releasing an object,0.9910855889320374,4,placing or releasing an object,0.986840009689331,3
+684,15,0,placing or releasing an object,0.9978720545768738,7,moving or navigating to a location,0.9931932687759399,6
+685,7,6,moving or navigating to a location,0.998367965221405,7,opening or closing a container or appliance,0.9984065890312195,7
+686,17,11,opening or closing a container or appliance,0.9967559576034546,6,opening or closing a container or appliance,0.9953629970550537,6
+687,18,-1,opening or closing a container or appliance,0.9974632859230042,7,placing or releasing an object,0.9967710971832275,7
+688,0,-1,moving or navigating to a location,0.9984726905822754,7,moving or navigating to a location,0.9978311657905579,6
+689,18,-1,opening or closing a container or appliance,0.9905460476875305,5,opening or closing a container or appliance,0.986005425453186,7
+690,7,6,moving or navigating to a location,0.99757319688797,6,moving or navigating to a location,0.997536301612854,7
+691,2,-1,placing or releasing an object,0.9911292195320129,6,looking at or inspecting something,0.9610517024993896,5
+692,3,9,placing or releasing an object,0.9891092777252197,5,placing or releasing an object,0.9316056370735168,1
+693,15,-1,moving or navigating to a location,0.998886227607727,7,moving or navigating to a location,0.9981658458709717,7
+694,8,1,moving or navigating to a location,0.99871426820755,7,moving or navigating to a location,0.9992851614952087,7
+695,6,-1,placing or releasing an object,0.9917441606521606,4,placing or releasing an object,0.9820536971092224,3
+696,-1,3,opening or closing a container or appliance,0.993866503238678,6,placing or releasing an object,0.9919886589050293,6
+697,8,-1,moving or navigating to a location,0.9964988827705383,7,moving or navigating to a location,0.9951611757278442,7
+698,-1,1,moving or navigating to a location,0.9984942078590393,7,moving or navigating to a location,0.9986120462417603,7
+699,15,0,moving or navigating to a location,0.9983481168746948,7,placing or releasing an object,0.9962757229804993,7
+700,22,16,opening or closing a container or appliance,0.9983773827552795,6,placing or releasing an object,0.9929921627044678,6
+701,6,5,moving or navigating to a location,0.9988185167312622,5,moving or navigating to a location,0.998388409614563,6
+702,21,21,placing or releasing an object,0.9970762133598328,6,placing or releasing an object,0.9906143546104431,6
+703,0,14,moving or navigating to a location,0.9985249042510986,7,moving or navigating to a location,0.9988386631011963,7
+704,14,20,opening or closing a container or appliance,0.994506299495697,6,placing or releasing an object,0.9730775952339172,7
+705,5,8,opening or closing a container or appliance,0.9983519911766052,6,placing or releasing an object,0.9958878755569458,7
+706,0,1,moving or navigating to a location,0.9968603253364563,6,moving or navigating to a location,0.9981512427330017,7
+707,16,20,opening or closing a container or appliance,0.9976199269294739,7,placing or releasing an object,0.9711703062057495,6
+708,2,0,looking at or inspecting something,0.9971362352371216,6,moving or navigating to a location,0.9966531991958618,7
+709,26,3,placing or releasing an object,0.9946138262748718,6,opening or closing a container or appliance,0.9906887412071228,6
+710,8,2,moving or navigating to a location,0.9985636472702026,7,moving or navigating to a location,0.9971269369125366,7
+711,0,2,moving or navigating to a location,0.9972699284553528,7,moving or navigating to a location,0.9992280602455139,7
+712,11,4,opening or closing a container or appliance,0.997986376285553,6,opening or closing a container or appliance,0.9981601238250732,7
+713,5,8,cutting or cleaning an object,0.9943530559539795,6,cutting or cleaning an object,0.9972214102745056,7
+714,7,6,moving or navigating to a location,0.998575747013092,7,moving or navigating to a location,0.9978985786437988,7
+715,4,5,moving or navigating to a location,0.9950770735740662,6,placing or releasing an object,0.9788771271705627,6
+716,21,21,looking at or inspecting something,0.9162420630455017,6,moving or navigating to a location,0.8341705799102783,5
+717,9,-1,opening or closing a container or appliance,0.9963862299919128,7,moving or navigating to a location,0.9886355996131897,7
+718,0,17,moving or navigating to a location,0.9982646107673645,7,moving or navigating to a location,0.9989583492279053,7
+719,13,0,looking at or inspecting something,0.995224118232727,5,moving or navigating to a location,0.9916571378707886,7
+720,18,-1,placing or releasing an object,0.9965089559555054,6,placing or releasing an object,0.9710444808006287,7
+721,7,6,moving or navigating to a location,0.9964061975479126,7,moving or navigating to a location,0.9972872734069824,7
+722,13,-1,moving or navigating to a location,0.9984868764877319,7,moving or navigating to a location,0.9992467164993286,7
+723,24,0,opening or closing a container or appliance,0.9990085959434509,6,opening or closing a container or appliance,0.9982527494430542,7
+724,17,11,opening or closing a container or appliance,0.9952740669250488,5,opening or closing a container or appliance,0.9954332709312439,7
+725,16,10,placing or releasing an object,0.9976722002029419,7,placing or releasing an object,0.9555099010467529,6
+726,12,10,cutting or cleaning an object,0.9860497713088989,7,cutting or cleaning an object,0.975208580493927,7
+727,3,9,opening or closing a container or appliance,0.996090829372406,6,opening or closing a container or appliance,0.9956482648849487,6
+728,10,3,opening or closing a container or appliance,0.9985846281051636,6,opening or closing a container or appliance,0.9964398145675659,7
+729,1,17,moving or navigating to a location,0.9987786412239075,7,moving or navigating to a location,0.9982098937034607,7
+730,12,10,placing or releasing an object,0.997343897819519,6,placing or releasing an object,0.9906445145606995,7
+731,18,-1,placing or releasing an object,0.9929437637329102,6,placing or releasing an object,0.9924557209014893,7
+732,19,14,moving or navigating to a location,0.9987344145774841,7,moving or navigating to a location,0.9987261295318604,7
+733,19,14,moving or navigating to a location,0.9983474016189575,6,moving or navigating to a location,0.9965158104896545,7
+734,9,1,moving or navigating to a location,0.998810887336731,7,moving or navigating to a location,0.9989147782325745,7
+735,19,17,opening or closing a container or appliance,0.9976786375045776,7,switching a device on or off,0.9889470934867859,7
+736,-1,-1,moving or navigating to a location,0.997684121131897,6,moving or navigating to a location,0.9949609637260437,6
+737,-1,-1,placing or releasing an object,0.9954213500022888,4,picking up or grasping an object,0.6842373609542847,2
+738,4,9,placing or releasing an object,0.9719315767288208,4,placing or releasing an object,0.9862502813339233,4
+739,24,-1,opening or closing a container or appliance,0.9968839287757874,6,opening or closing a container or appliance,0.9938344359397888,6
+740,19,1,moving or navigating to a location,0.9976766705513,5,moving or navigating to a location,0.9979107975959778,5
+741,2,7,opening or closing a container or appliance,0.9976912140846252,6,opening or closing a container or appliance,0.9929180145263672,7
+742,12,13,looking at or inspecting something,0.9969468116760254,6,looking at or inspecting something,0.9987102746963501,7
+743,15,0,placing or releasing an object,0.9968302845954895,7,placing or releasing an object,0.9614328742027283,5
+744,10,3,placing or releasing an object,0.9948911070823669,6,picking up or grasping an object,0.9780445098876953,5
+745,9,1,moving or navigating to a location,0.9984471797943115,7,moving or navigating to a location,0.9973947405815125,7
+746,20,1,moving or navigating to a location,0.9983454346656799,7,moving or navigating to a location,0.999148428440094,7
+747,0,1,moving or navigating to a location,0.9988097548484802,6,moving or navigating to a location,0.9992485046386719,6
+748,8,2,moving or navigating to a location,0.9967190623283386,6,moving or navigating to a location,0.9971916675567627,7
+749,13,-1,moving or navigating to a location,0.9969083070755005,7,placing or releasing an object,0.9785808324813843,6
+750,15,2,moving or navigating to a location,0.9949395060539246,5,moving or navigating to a location,0.9980369210243225,7
+751,18,-1,looking at or inspecting something,0.9905374646186829,5,placing or releasing an object,0.9862909317016602,6
+752,1,20,opening or closing a container or appliance,0.9985461235046387,7,moving or navigating to a location,0.9808938503265381,6
+753,3,9,moving or navigating to a location,0.9958897829055786,4,placing or releasing an object,0.9946763515472412,4
+754,8,1,moving or navigating to a location,0.9954243898391724,6,moving or navigating to a location,0.9987640380859375,6
+755,7,6,moving or navigating to a location,0.9990312457084656,7,moving or navigating to a location,0.998632550239563,7
+756,26,3,moving or navigating to a location,0.9955479502677917,6,opening or closing a container or appliance,0.9981800317764282,7
+757,10,-1,moving or navigating to a location,0.9981654286384583,7,moving or navigating to a location,0.9991168975830078,7
+758,0,-1,moving or navigating to a location,0.9972633123397827,7,opening or closing a container or appliance,0.9973947405815125,7
+759,19,2,moving or navigating to a location,0.9986528158187866,6,moving or navigating to a location,0.9981522560119629,6
+760,14,5,cutting or cleaning an object,0.9927842617034912,6,moving or navigating to a location,0.9919422268867493,6
+761,5,10,moving or navigating to a location,0.9990495443344116,6,placing or releasing an object,0.9933784604072571,7
+762,10,3,opening or closing a container or appliance,0.9948888421058655,6,placing or releasing an object,0.99482661485672,7
+763,12,10,placing or releasing an object,0.9945065379142761,6,placing or releasing an object,0.9821740984916687,6
+764,0,15,moving or navigating to a location,0.9982696175575256,7,moving or navigating to a location,0.9976649880409241,7
+765,22,16,opening or closing a container or appliance,0.9977876543998718,6,opening or closing a container or appliance,0.9938299059867859,7
+766,4,9,moving or navigating to a location,0.9865999817848206,4,moving or navigating to a location,0.9836107492446899,4
+767,25,1,moving or navigating to a location,0.9987895488739014,7,moving or navigating to a location,0.9992285370826721,7
+768,-1,3,moving or navigating to a location,0.9939724206924438,6,placing or releasing an object,0.9969677329063416,7
+769,11,4,opening or closing a container or appliance,0.9986066818237305,7,placing or releasing an object,0.9966533780097961,7
+770,11,4,placing or releasing an object,0.9966537952423096,6,placing or releasing an object,0.9917996525764465,7
+771,15,17,placing or releasing an object,0.9877492189407349,6,switching a device on or off,0.9927370548248291,7
+772,0,14,moving or navigating to a location,0.9974120855331421,6,moving or navigating to a location,0.9974998831748962,7
+773,2,0,placing or releasing an object,0.9971886873245239,6,moving or navigating to a location,0.996992290019989,7
+774,16,10,cutting or cleaning an object,0.9977915287017822,6,cutting or cleaning an object,0.9865107536315918,7
+775,5,8,placing or releasing an object,0.9972032904624939,7,placing or releasing an object,0.9865350723266602,7
+776,1,15,moving or navigating to a location,0.99863201379776,7,moving or navigating to a location,0.9878710508346558,6
+777,1,6,opening or closing a container or appliance,0.9983386397361755,7,moving or navigating to a location,0.998187243938446,7
+778,6,5,moving or navigating to a location,0.9976962208747864,7,moving or navigating to a location,0.9917603731155396,6
+779,9,-1,moving or navigating to a location,0.9972651600837708,7,moving or navigating to a location,0.9976820945739746,7
+780,12,10,placing or releasing an object,0.9959579706192017,6,placing or releasing an object,0.9943405985832214,6
+781,-1,21,moving or navigating to a location,0.9969924688339233,6,opening or closing a container or appliance,0.9939354062080383,7
+782,20,1,moving or navigating to a location,0.9968715310096741,6,moving or navigating to a location,0.9986242651939392,6
+783,7,6,moving or navigating to a location,0.9969065189361572,7,moving or navigating to a location,0.9985871315002441,6
+784,2,-1,placing or releasing an object,0.9935067892074585,6,placing or releasing an object,0.9902034997940063,7
+785,11,6,opening or closing a container or appliance,0.9971780776977539,7,moving or navigating to a location,0.9985629916191101,7
+786,18,-1,placing or releasing an object,0.9977493286132812,6,placing or releasing an object,0.9914547801017761,6
+787,-1,18,moving or navigating to a location,0.9985852837562561,7,moving or navigating to a location,0.9988781213760376,7
+788,13,-1,moving or navigating to a location,0.9988805055618286,7,moving or navigating to a location,0.9991931915283203,7
+789,1,18,opening or closing a container or appliance,0.9985756874084473,7,moving or navigating to a location,0.9982824325561523,7
+790,-1,1,moving or navigating to a location,0.9983615875244141,7,opening or closing a container or appliance,0.9990304112434387,7
+791,21,-1,moving or navigating to a location,0.9944261908531189,6,moving or navigating to a location,0.9846133589744568,6
+792,3,9,placing or releasing an object,0.9977618455886841,4,picking up or grasping an object,0.9955875873565674,4
+793,-1,2,moving or navigating to a location,0.9984198808670044,6,moving or navigating to a location,0.999025285243988,7
+794,7,14,moving or navigating to a location,0.9981686472892761,7,opening or closing a container or appliance,0.9988088011741638,7
+795,9,1,moving or navigating to a location,0.9989422559738159,7,moving or navigating to a location,0.998609721660614,6
+796,3,9,moving or navigating to a location,0.9882235527038574,5,placing or releasing an object,0.9755743145942688,6
+797,-1,-1,moving or navigating to a location,0.9980536103248596,7,moving or navigating to a location,0.9972004890441895,6
+798,10,-1,moving or navigating to a location,0.9978203177452087,7,moving or navigating to a location,0.9991048574447632,7
+799,11,4,opening or closing a container or appliance,0.9976980090141296,7,moving or navigating to a location,0.9980980753898621,7
+800,22,16,opening or closing a container or appliance,0.9957354068756104,6,opening or closing a container or appliance,0.9849236011505127,6
+801,-1,-1,moving or navigating to a location,0.9929311871528625,6,placing or releasing an object,0.9656979441642761,4
+802,2,7,placing or releasing an object,0.9929182529449463,5,placing or releasing an object,0.9698078632354736,6
+803,4,1,moving or navigating to a location,0.9991778135299683,7,moving or navigating to a location,0.9989868402481079,7
+804,2,7,opening or closing a container or appliance,0.996420681476593,6,moving or navigating to a location,0.9915695786476135,7
+805,11,4,placing or releasing an object,0.9965774416923523,6,opening or closing a container or appliance,0.9979014992713928,7
+806,5,13,placing or releasing an object,0.9976099133491516,6,looking at or inspecting something,0.9944818019866943,7
+807,24,0,opening or closing a container or appliance,0.9977359175682068,6,moving or navigating to a location,0.9975439310073853,7
+808,0,-1,moving or navigating to a location,0.9966592788696289,4,moving or navigating to a location,0.9958621859550476,6
+809,9,-1,opening or closing a container or appliance,0.995010256767273,5,opening or closing a container or appliance,0.9940782189369202,7
+810,13,0,moving or navigating to a location,0.9986259341239929,7,switching a device on or off,0.9978435635566711,7
+811,24,0,moving or navigating to a location,0.9978733658790588,6,moving or navigating to a location,0.996992290019989,7
+812,12,10,cutting or cleaning an object,0.9916877746582031,6,cutting or cleaning an object,0.9973831176757812,6
+813,2,14,placing or releasing an object,0.9971573352813721,6,moving or navigating to a location,0.9965580105781555,6
+814,9,13,cutting or cleaning an object,0.9970934391021729,7,cutting or cleaning an object,0.9897854924201965,7
+815,6,-1,moving or navigating to a location,0.9976516366004944,6,moving or navigating to a location,0.9961381554603577,6
+816,5,8,placing or releasing an object,0.9969660043716431,6,placing or releasing an object,0.9930297136306763,6
+817,18,-1,opening or closing a container or appliance,0.9922440052032471,7,placing or releasing an object,0.997952401638031,7
+818,-1,3,moving or navigating to a location,0.9970235228538513,6,placing or releasing an object,0.9830280542373657,6
+819,5,8,opening or closing a container or appliance,0.9982737898826599,7,placing or releasing an object,0.9954144954681396,7
+820,15,0,placing or releasing an object,0.9980049133300781,7,placing or releasing an object,0.9756020307540894,5
+821,25,2,moving or navigating to a location,0.9975031018257141,7,moving or navigating to a location,0.9990465044975281,7
+822,23,19,moving or navigating to a location,0.9973310828208923,7,moving or navigating to a location,0.9975889921188354,7
+823,-1,21,looking at or inspecting something,0.9944540858268738,6,opening or closing a container or appliance,0.9934216737747192,6
+824,1,1,moving or navigating to a location,0.9965013861656189,6,moving or navigating to a location,0.9979677796363831,7
+825,5,4,moving or navigating to a location,0.9988112449645996,7,moving or navigating to a location,0.9979175329208374,7
+826,2,4,opening or closing a container or appliance,0.9938337206840515,6,opening or closing a container or appliance,0.9894327521324158,5
+827,2,7,moving or navigating to a location,0.9976881146430969,6,moving or navigating to a location,0.992489218711853,6
+828,16,-1,opening or closing a container or appliance,0.9985891580581665,6,opening or closing a container or appliance,0.9618205428123474,7
+829,17,11,looking at or inspecting something,0.9973822236061096,6,cutting or cleaning an object,0.9982088208198547,6
+830,18,-1,placing or releasing an object,0.9972193837165833,6,switching a device on or off,0.9748600721359253,7
+831,5,8,cutting or cleaning an object,0.9979649186134338,6,cutting or cleaning an object,0.9921429753303528,7
+832,2,5,opening or closing a container or appliance,0.9987566471099854,7,picking up or grasping an object,0.9903421401977539,7
+833,2,0,opening or closing a container or appliance,0.9918940663337708,6,opening or closing a container or appliance,0.9974220991134644,6
+834,-1,14,moving or navigating to a location,0.9983627200126648,7,opening or closing a container or appliance,0.9978967308998108,7
+835,4,0,looking at or inspecting something,0.9984192252159119,6,looking at or inspecting something,0.9945105910301208,7
+836,1,1,moving or navigating to a location,0.9984011054039001,7,moving or navigating to a location,0.9981539845466614,7
+837,5,8,placing or releasing an object,0.9964570999145508,6,picking up or grasping an object,0.9900503158569336,6
+838,18,11,moving or navigating to a location,0.9990904927253723,6,moving or navigating to a location,0.9958097338676453,7
+839,15,0,moving or navigating to a location,0.9981631636619568,7,moving or navigating to a location,0.994074821472168,6
+840,-1,14,moving or navigating to a location,0.9975863099098206,6,moving or navigating to a location,0.9977544546127319,6
+841,5,8,moving or navigating to a location,0.9984310269355774,6,looking at or inspecting something,0.9950900673866272,7
+842,1,1,moving or navigating to a location,0.9984025359153748,6,moving or navigating to a location,0.9985834360122681,6
+843,17,11,placing or releasing an object,0.9923616051673889,6,placing or releasing an object,0.9925264716148376,6
+844,-1,5,moving or navigating to a location,0.9983428716659546,6,moving or navigating to a location,0.9985194206237793,7
+845,1,-1,moving or navigating to a location,0.998222291469574,6,moving or navigating to a location,0.9978144764900208,6
+846,13,-1,placing or releasing an object,0.9971274137496948,6,placing or releasing an object,0.9913146495819092,7
+847,1,14,moving or navigating to a location,0.9980802536010742,7,moving or navigating to a location,0.9986989498138428,7
+848,11,4,placing or releasing an object,0.9946640133857727,6,placing or releasing an object,0.9939355254173279,6
+849,0,2,moving or navigating to a location,0.9975314736366272,7,moving or navigating to a location,0.9987598061561584,6
+850,2,5,opening or closing a container or appliance,0.9987576603889465,6,opening or closing a container or appliance,0.9950224161148071,7
+851,17,11,opening or closing a container or appliance,0.9983091354370117,6,opening or closing a container or appliance,0.9987952709197998,6
+852,7,6,moving or navigating to a location,0.9981623888015747,7,moving or navigating to a location,0.998288631439209,7
+853,8,1,moving or navigating to a location,0.998482346534729,7,moving or navigating to a location,0.9978833794593811,6
+854,9,-1,looking at or inspecting something,0.9943308234214783,5,looking at or inspecting something,0.9438424110412598,4
+855,1,17,moving or navigating to a location,0.9981006979942322,7,moving or navigating to a location,0.996091902256012,7
+856,6,1,moving or navigating to a location,0.9984533786773682,4,moving or navigating to a location,0.9973529577255249,5
+857,3,-1,moving or navigating to a location,0.9987275004386902,5,looking at or inspecting something,0.9981772899627686,6
+858,15,0,picking up or grasping an object,0.9927648305892944,5,moving or navigating to a location,0.9962499737739563,6
+859,-1,1,moving or navigating to a location,0.9981679916381836,5,moving or navigating to a location,0.9985208511352539,6
+860,12,-1,moving or navigating to a location,0.998693585395813,6,moving or navigating to a location,0.9979214668273926,7
+861,9,-1,opening or closing a container or appliance,0.9960305094718933,7,looking at or inspecting something,0.9649749994277954,5
+862,12,13,opening or closing a container or appliance,0.9988391995429993,6,picking up or grasping an object,0.9964206218719482,6
+863,24,-1,placing or releasing an object,0.9956598281860352,6,moving or navigating to a location,0.9850203394889832,7
+864,4,12,moving or navigating to a location,0.9979373216629028,7,moving or navigating to a location,0.9983435273170471,7
+865,16,13,opening or closing a container or appliance,0.9980379343032837,7,opening or closing a container or appliance,0.9916630387306213,7
+866,2,-1,moving or navigating to a location,0.997693657875061,5,moving or navigating to a location,0.971057653427124,7
+867,4,9,placing or releasing an object,0.997857391834259,7,moving or navigating to a location,0.9931809902191162,7
+868,8,2,moving or navigating to a location,0.9978364109992981,5,moving or navigating to a location,0.9985369443893433,7
+869,6,-1,moving or navigating to a location,0.9971864819526672,4,moving or navigating to a location,0.9929527640342712,6
+870,0,1,moving or navigating to a location,0.9987138509750366,7,moving or navigating to a location,0.9988729953765869,7
+871,3,9,moving or navigating to a location,0.9985352754592896,4,moving or navigating to a location,0.9957666993141174,5
+872,0,-1,moving or navigating to a location,0.9985098838806152,7,moving or navigating to a location,0.998324990272522,7
+873,3,0,picking up or grasping an object,0.9957218766212463,5,placing or releasing an object,0.9960567951202393,6
+874,23,16,opening or closing a container or appliance,0.9987207055091858,7,opening or closing a container or appliance,0.9983699321746826,7
+875,6,15,moving or navigating to a location,0.9983789324760437,4,moving or navigating to a location,0.9932528138160706,6
+876,2,5,moving or navigating to a location,0.998370349407196,6,opening or closing a container or appliance,0.997281551361084,7
+877,6,-1,moving or navigating to a location,0.9970444440841675,4,moving or navigating to a location,0.9936238527297974,6
+878,11,4,opening or closing a container or appliance,0.9981897473335266,6,opening or closing a container or appliance,0.9977834224700928,7
+879,4,2,moving or navigating to a location,0.9944474697113037,4,moving or navigating to a location,0.9965823888778687,7
+880,16,13,looking at or inspecting something,0.9864298701286316,6,placing or releasing an object,0.980327844619751,7
+881,-1,14,moving or navigating to a location,0.9989845752716064,7,moving or navigating to a location,0.9995816349983215,7
+882,4,2,moving or navigating to a location,0.9976266622543335,3,moving or navigating to a location,0.9986870884895325,7
+883,15,7,placing or releasing an object,0.9953104853630066,7,moving or navigating to a location,0.9774309992790222,6
+884,22,16,placing or releasing an object,0.9874810576438904,6,placing or releasing an object,0.9747380614280701,5
+885,3,9,moving or navigating to a location,0.9982725381851196,7,placing or releasing an object,0.9898598790168762,6
+886,10,3,moving or navigating to a location,0.9979208707809448,6,moving or navigating to a location,0.9981001615524292,7
+887,7,6,moving or navigating to a location,0.9968871474266052,7,moving or navigating to a location,0.9973881840705872,7
+888,1,1,moving or navigating to a location,0.9987086653709412,7,moving or navigating to a location,0.9991543292999268,7
+889,11,4,opening or closing a container or appliance,0.9985109567642212,7,moving or navigating to a location,0.9977006316184998,7
+890,26,3,moving or navigating to a location,0.9976668953895569,6,opening or closing a container or appliance,0.9969147443771362,7
+891,16,13,placing or releasing an object,0.9981335997581482,6,cutting or cleaning an object,0.9888203740119934,7
+892,4,-1,moving or navigating to a location,0.9989888668060303,7,moving or navigating to a location,0.998191773891449,7
+893,-1,21,placing or releasing an object,0.9977441430091858,6,placing or releasing an object,0.9953836798667908,6
+894,6,2,moving or navigating to a location,0.9979974031448364,6,moving or navigating to a location,0.9982598423957825,7
+895,5,8,cutting or cleaning an object,0.9976325035095215,6,picking up or grasping an object,0.9955434203147888,6
+896,20,-1,moving or navigating to a location,0.99676513671875,7,moving or navigating to a location,0.9932683110237122,6
+897,6,-1,placing or releasing an object,0.9838694334030151,4,placing or releasing an object,0.9827768206596375,4
+898,-1,3,moving or navigating to a location,0.994544267654419,6,placing or releasing an object,0.9951404333114624,6
+899,9,11,opening or closing a container or appliance,0.9981127381324768,7,opening or closing a container or appliance,0.9978392720222473,7
+900,19,1,moving or navigating to a location,0.9982477426528931,7,moving or navigating to a location,0.9985179305076599,7
+901,10,-1,moving or navigating to a location,0.9985077977180481,7,moving or navigating to a location,0.9980244636535645,7
+902,-1,-1,placing or releasing an object,0.9954384565353394,4,picking up or grasping an object,0.9596153497695923,5
+903,8,2,moving or navigating to a location,0.9963677525520325,6,moving or navigating to a location,0.9983112215995789,7
+904,2,7,moving or navigating to a location,0.98957759141922,6,moving or navigating to a location,0.9862749576568604,7
+905,24,0,moving or navigating to a location,0.9979146122932434,6,moving or navigating to a location,0.9942301511764526,6
+906,16,13,cutting or cleaning an object,0.9937004446983337,6,cutting or cleaning an object,0.9863040447235107,5
+907,10,3,opening or closing a container or appliance,0.9961367249488831,6,opening or closing a container or appliance,0.9948233962059021,6
+908,7,6,moving or navigating to a location,0.9982768297195435,7,moving or navigating to a location,0.9986745119094849,7
+909,9,2,moving or navigating to a location,0.9976418614387512,7,moving or navigating to a location,0.9984383583068848,7
+910,3,9,placing or releasing an object,0.9969282746315002,7,placing or releasing an object,0.9937747716903687,3
+911,0,1,moving or navigating to a location,0.9976937174797058,6,moving or navigating to a location,0.9975878596305847,7
+912,0,17,moving or navigating to a location,0.9976882934570312,7,moving or navigating to a location,0.9963672757148743,7
+913,11,4,moving or navigating to a location,0.9945611953735352,6,opening or closing a container or appliance,0.9926271438598633,7
+914,21,0,moving or navigating to a location,0.9985477924346924,6,moving or navigating to a location,0.996992290019989,7
+915,8,1,moving or navigating to a location,0.998721718788147,7,moving or navigating to a location,0.998798668384552,7
+916,25,-1,moving or navigating to a location,0.9983032941818237,7,moving or navigating to a location,0.9990538358688354,7
+917,0,-1,moving or navigating to a location,0.9968067407608032,4,moving or navigating to a location,0.997975766658783,6
+918,16,0,moving or navigating to a location,0.9987888932228088,6,moving or navigating to a location,0.9940158128738403,7
+919,6,1,moving or navigating to a location,0.9963552355766296,4,moving or navigating to a location,0.9980379939079285,6
+920,8,-1,moving or navigating to a location,0.9977291226387024,7,moving or navigating to a location,0.9985795021057129,7
+921,-1,15,looking at or inspecting something,0.997982919216156,6,moving or navigating to a location,0.9962913393974304,7
+922,5,8,moving or navigating to a location,0.9946926236152649,6,placing or releasing an object,0.9864972829818726,6
+923,17,11,opening or closing a container or appliance,0.9972810745239258,6,opening or closing a container or appliance,0.9948850870132446,7
+924,6,5,moving or navigating to a location,0.9979298710823059,5,moving or navigating to a location,0.9982878565788269,7
+925,4,0,moving or navigating to a location,0.9976385831832886,5,opening or closing a container or appliance,0.9960313439369202,6
+926,-1,6,moving or navigating to a location,0.9977453947067261,7,moving or navigating to a location,0.9973858594894409,7
+927,8,12,moving or navigating to a location,0.9988642334938049,7,moving or navigating to a location,0.9984205961227417,7
+928,11,4,moving or navigating to a location,0.9979821443557739,7,opening or closing a container or appliance,0.9983847737312317,7
+929,3,9,placing or releasing an object,0.9938681721687317,6,placing or releasing an object,0.9938682317733765,6
+930,-1,15,moving or navigating to a location,0.9897090792655945,6,moving or navigating to a location,0.9897090792655945,6
+931,0,2,moving or navigating to a location,0.9958592057228088,5,moving or navigating to a location,0.9981542229652405,7
+932,18,-1,placing or releasing an object,0.9908032417297363,6,placing or releasing an object,0.9917699694633484,6
+933,-1,21,moving or navigating to a location,0.99798184633255,6,opening or closing a container or appliance,0.9981637001037598,7
+934,12,10,placing or releasing an object,0.9976151585578918,7,opening or closing a container or appliance,0.9951901435852051,7
+935,2,0,opening or closing a container or appliance,0.9985042810440063,6,moving or navigating to a location,0.9956136345863342,7
+936,3,-1,moving or navigating to a location,0.9989190697669983,7,moving or navigating to a location,0.998501718044281,7
+937,-1,-1,moving or navigating to a location,0.9945827722549438,6,moving or navigating to a location,0.9933235049247742,7
+938,4,1,moving or navigating to a location,0.9985928535461426,6,moving or navigating to a location,0.9980237483978271,5
+939,18,-1,opening or closing a container or appliance,0.9828079342842102,6,placing or releasing an object,0.9960179328918457,7
+940,2,20,opening or closing a container or appliance,0.9990313053131104,7,moving or navigating to a location,0.9982099533081055,7
+941,12,13,placing or releasing an object,0.9966927766799927,6,picking up or grasping an object,0.9978759288787842,7
+942,6,5,moving or navigating to a location,0.9978748559951782,7,opening or closing a container or appliance,0.9954923391342163,6
+943,4,15,moving or navigating to a location,0.9974152445793152,5,moving or navigating to a location,0.9930009841918945,6
+944,21,0,moving or navigating to a location,0.9973634481430054,6,opening or closing a container or appliance,0.9963764548301697,6
+945,9,1,moving or navigating to a location,0.9983786940574646,7,moving or navigating to a location,0.9990654587745667,7
+946,12,10,opening or closing a container or appliance,0.9980026483535767,6,moving or navigating to a location,0.9656574130058289,6
+947,11,4,moving or navigating to a location,0.9976925253868103,6,opening or closing a container or appliance,0.9986463785171509,7
+948,1,1,moving or navigating to a location,0.9987058043479919,7,moving or navigating to a location,0.9988824725151062,7
+949,8,2,moving or navigating to a location,0.9974862933158875,7,moving or navigating to a location,0.9922907948493958,7
+950,2,5,opening or closing a container or appliance,0.9819914102554321,4,opening or closing a container or appliance,0.9185671806335449,4
+951,23,19,moving or navigating to a location,0.9985550045967102,7,opening or closing a container or appliance,0.9989056587219238,7
+952,-1,0,opening or closing a container or appliance,0.9966674447059631,7,opening or closing a container or appliance,0.9975030422210693,7
+953,20,16,picking up or grasping an object,0.9942026734352112,6,placing or releasing an object,0.989706814289093,6
+954,-1,12,moving or navigating to a location,0.9982254505157471,4,moving or navigating to a location,0.9977670907974243,7
+955,14,-1,moving or navigating to a location,0.9979056715965271,6,opening or closing a container or appliance,0.9944900274276733,6
+956,10,16,opening or closing a container or appliance,0.9977041482925415,6,opening or closing a container or appliance,0.9977378845214844,6
+957,9,2,moving or navigating to a location,0.9982126355171204,7,moving or navigating to a location,0.998966634273529,7
+958,6,12,moving or navigating to a location,0.9978224039077759,4,moving or navigating to a location,0.9977632164955139,6
+959,0,2,moving or navigating to a location,0.9981553554534912,6,moving or navigating to a location,0.9978111386299133,7
+960,12,13,looking at or inspecting something,0.9985696077346802,6,cutting or cleaning an object,0.9978926777839661,6
+961,14,0,cutting or cleaning an object,0.9980435371398926,6,moving or navigating to a location,0.9961392283439636,7
+962,4,1,moving or navigating to a location,0.9981527328491211,7,moving or navigating to a location,0.998652994632721,7
+963,21,7,opening or closing a container or appliance,0.9930280447006226,6,opening or closing a container or appliance,0.9933344125747681,7
+964,-1,-1,cutting or cleaning an object,0.9976567625999451,6,cutting or cleaning an object,0.9945342540740967,6
+965,-1,5,moving or navigating to a location,0.9992879629135132,7,moving or navigating to a location,0.9991692304611206,7
+966,-1,2,opening or closing a container or appliance,0.9979867935180664,6,moving or navigating to a location,0.9979981780052185,7
+967,14,7,placing or releasing an object,0.9886695146560669,6,moving or navigating to a location,0.9787994027137756,7
+968,9,1,moving or navigating to a location,0.9983147382736206,7,moving or navigating to a location,0.9972568154335022,6
+969,5,8,cutting or cleaning an object,0.9959278702735901,6,picking up or grasping an object,0.995209276676178,6
+970,16,13,cutting or cleaning an object,0.9938668012619019,4,cutting or cleaning an object,0.9689767360687256,7
+971,-1,3,moving or navigating to a location,0.9969379901885986,6,placing or releasing an object,0.996235728263855,7
+972,9,12,moving or navigating to a location,0.9985405206680298,7,moving or navigating to a location,0.9980669021606445,7
+973,4,-1,moving or navigating to a location,0.9986720681190491,7,moving or navigating to a location,0.9986491203308105,7
+974,12,10,placing or releasing an object,0.9892272353172302,6,placing or releasing an object,0.9870412349700928,6
+975,25,2,moving or navigating to a location,0.9981890916824341,7,moving or navigating to a location,0.9990299940109253,7
+976,13,-1,placing or releasing an object,0.9965267181396484,6,placing or releasing an object,0.9539842009544373,4
+977,1,2,moving or navigating to a location,0.9986759424209595,7,moving or navigating to a location,0.9984990954399109,7
+978,0,1,moving or navigating to a location,0.9955502152442932,6,moving or navigating to a location,0.9963972568511963,4
+979,6,-1,placing or releasing an object,0.9932816028594971,4,placing or releasing an object,0.9877825975418091,5
+980,9,15,moving or navigating to a location,0.9988251328468323,7,moving or navigating to a location,0.9972642064094543,7
+981,-1,17,moving or navigating to a location,0.9971848130226135,7,moving or navigating to a location,0.9982240200042725,7
+982,-1,1,moving or navigating to a location,0.9980791211128235,7,opening or closing a container or appliance,0.9979262351989746,7
+983,9,18,moving or navigating to a location,0.9976716041564941,7,moving or navigating to a location,0.9978142976760864,7
+984,8,17,moving or navigating to a location,0.9984179735183716,7,moving or navigating to a location,0.9981430768966675,7
+985,11,4,opening or closing a container or appliance,0.9940645694732666,6,opening or closing a container or appliance,0.9946151375770569,6
+986,7,6,moving or navigating to a location,0.9979129433631897,6,moving or navigating to a location,0.9979854822158813,7
+987,6,0,moving or navigating to a location,0.998151421546936,5,moving or navigating to a location,0.9959388971328735,7
+988,0,1,moving or navigating to a location,0.9851568341255188,4,moving or navigating to a location,0.9967786073684692,7
+989,5,11,placing or releasing an object,0.992887556552887,6,placing or releasing an object,0.9829802513122559,6
+990,8,15,moving or navigating to a location,0.9979811310768127,6,moving or navigating to a location,0.9960322976112366,5
+991,23,16,moving or navigating to a location,0.9989238977432251,7,opening or closing a container or appliance,0.9981561303138733,7
+992,9,15,moving or navigating to a location,0.9980656504631042,7,moving or navigating to a location,0.9932886362075806,6
+993,15,0,placing or releasing an object,0.9979119300842285,7,moving or navigating to a location,0.9977917075157166,7
+994,7,6,moving or navigating to a location,0.9984830021858215,7,moving or navigating to a location,0.9986394047737122,7
+995,17,11,placing or releasing an object,0.9925634860992432,5,picking up or grasping an object,0.9882670640945435,6
+996,9,18,moving or navigating to a location,0.9987944960594177,7,moving or navigating to a location,0.998960018157959,7
+997,2,0,cutting or cleaning an object,0.9984369277954102,6,moving or navigating to a location,0.9967760443687439,7
+998,10,3,opening or closing a container or appliance,0.9964287281036377,6,placing or releasing an object,0.9404110312461853,5
+999,-1,0,placing or releasing an object,0.9901735782623291,6,placing or releasing an object,0.9912434816360474,6
+1000,8,2,moving or navigating to a location,0.9979722499847412,6,moving or navigating to a location,0.9989578127861023,6

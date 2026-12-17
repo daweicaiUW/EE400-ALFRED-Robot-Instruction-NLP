@@ -1,0 +1,9 @@
+﻿expert_action,count,reference
+GotoLocation,483,Navigation
+PickupObject,223,Grasping
+SliceObject,27,Cutting/Cleaning
+ToggleObject,5,Device Control
+PutObject,207,Placement
+CleanObject,14,Cutting/Cleaning
+CoolObject,28,UNMAPPED
+HeatObject,13,UNMAPPED

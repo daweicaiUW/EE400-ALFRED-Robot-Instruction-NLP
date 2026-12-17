@@ -1,0 +1,46 @@
+{
+  "exact_matches": 1000,
+  "unique_trajectories": 918,
+  "mapped_n": 959,
+  "unmapped_n": 41,
+  "counts": {
+    "GotoLocation": 483,
+    "PickupObject": 223,
+    "SliceObject": 27,
+    "ToggleObject": 5,
+    "PutObject": 207,
+    "CleanObject": 14,
+    "CoolObject": 28,
+    "HeatObject": 13
+  },
+  "metrics": [
+    {
+      "view": "full",
+      "mapped_n": 959,
+      "correct": 587,
+      "accuracy": 0.6120959332638165,
+      "macro_f1_supported_5": 0.39450885843076,
+      "balanced_accuracy": 0.40365690240196284,
+      "wilson_lower": 0.5808667167498772,
+      "wilson_upper": 0.6424306563590537
+    },
+    {
+      "view": "action",
+      "mapped_n": 959,
+      "correct": 606,
+      "accuracy": 0.6319082377476538,
+      "macro_f1_supported_5": 0.5080838300968438,
+      "balanced_accuracy": 0.49698937826077144,
+      "wilson_lower": 0.600913622879187,
+      "wilson_upper": 0.6618502626862061
+    }
+  ],
+  "paired": {
+    "both_correct": 510,
+    "full_only": 77,
+    "action_only": 96,
+    "both_wrong": 276
+  },
+  "majority_baseline": 0.5036496350364964,
+  "macro_definition": "Arithmetic mean across 5 reference classes with support. Opening/Closing and Inspection have no high-level reference class. Their predictions remain errors."
+}

@@ -1,0 +1,3 @@
+﻿Text view,Correct,Accuracy ↑,Macro-F1 ↑
+Full,587/959,61.21%,0.3945
+Filtered,606/959,63.19%,0.5081
